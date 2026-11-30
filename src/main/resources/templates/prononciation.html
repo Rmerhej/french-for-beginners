@@ -47,27 +47,26 @@
                         <p class="prononciation-exemple mb-0" th:utext="${exemplesHtml[itemStat.index]}">Exemple</p>
                     </div>
 
-                    <!-- Lecteur Audio (fichier enregistré) -->
-                    <div th:if="${item.audio != null and !item.audio.isBlank()}"
-                         class="mt-auto pt-3 border-top d-flex align-items-center gap-3">
-                        <button class="btn btn-primary btn-play" th:aria-label="'Écouter la prononciation de ' + ${item.son}">
-                            <i class="bi bi-play-fill fs-4" aria-hidden="true"></i>
-                        </button>
-                        <audio class="d-none">
-                            <source th:src="${item.audio}" type="audio/mpeg">
-                        </audio>
-                        <span class="fw-semibold">Écouter l'exemple</span>
-                    </div>
-
-                    <!-- Pas d'enregistrement : lecture avec la voix du navigateur (affichée si l'appareil sait lire à voix haute) -->
-                    <div th:unless="${item.audio != null and !item.audio.isBlank()}"
-                         class="mt-auto pt-3 border-top">
+                    <!-- Lecture avec la même voix française pour toutes les cartes (voix de l'appareil, affichée si l'appareil sait lire à voix haute) -->
+                    <div class="mt-auto pt-3 border-top">
                         <button type="button" class="btn btn-primary btn-say d-flex align-items-center gap-2"
-                                th:data-say="${item.exemple}"
+                                th:data-say="${item.exemple}" data-rate="0.65" data-pause="600"
                                 th:aria-label="|Écouter les mots d'exemple : ${item.son}|" hidden>
                             <i class="bi bi-volume-up-fill" aria-hidden="true"></i>
                             <span class="say-label">Écouter l'exemple</span>
                         </button>
+
+                        <!-- Secours : enregistrement, utilisé seulement si l'appareil ne sait pas lire à voix haute (masqué par prononciation-voix.js) -->
+                        <div th:if="${item.audio != null and !item.audio.isBlank()}"
+                             class="prononciation-audio-secours d-flex align-items-center gap-3">
+                            <button class="btn btn-primary btn-play" th:aria-label="'Écouter la prononciation de ' + ${item.son}">
+                                <i class="bi bi-play-fill fs-4" aria-hidden="true"></i>
+                            </button>
+                            <audio class="d-none">
+                                <source th:src="${item.audio}" type="audio/mpeg">
+                            </audio>
+                            <span class="fw-semibold">Écouter l'exemple</span>
+                        </div>
                     </div>
                 </div>
             </article>
@@ -81,7 +80,8 @@
 
 <th:block th:replace="~{fragments/assets :: bootstrap-js}"></th:block>
 <script src="/js/audio.js"></script>
-<script th:src="@{/js/say.js}"></script>
+<script th:src="@{/js/say.js(v=2)}"></script>
+<script th:src="@{/js/prononciation-voix.js}"></script>
 
 <link rel="stylesheet" th:href="@{/css/prononciation-page.css(v=2)}">
 </body>

@@ -2,7 +2,7 @@
  * Lecture à voix haute avec la voix française de l'appareil (aucun fichier audio nécessaire).
  * Un bouton <button class="btn-say" data-say="tu, tout" hidden> lit chaque mot, l'un après l'autre.
  * Le bouton n'apparaît que si l'appareil sait lire à voix haute.
- * Option data-lines : le texte est lu une ligne à la fois (dialogues) ; data-rate="0.9" règle la vitesse.
+ * Option data-lines : le texte est lu une ligne à la fois (dialogues) ; data-rate="0.9" règle la vitesse, data-pause="600" la pause (en ms) entre deux mots.
  * Exemple de texte : "tu / tout, rue / roue" -> quatre mots lus séparément.
  */
 (function () {
@@ -12,15 +12,38 @@
     var activeButton = null;
     var runId = 0;
     var timer = null;
+    var current = null; // garde une référence : certains navigateurs arrêtent la lecture si elle est perdue
 
+    var FEMALE = /hortense|denise|julie|am[eé]lie|audrey|marie|c[eé]line|virginie|google fran|fran[cç]ais.*(female|femme)/i;
+    var MALE = /thomas|paul|claude|henri|antoine|nicolas|mathieu|r[eé]my|guillaume|male|homme/i;
+
+    /** Choisit toujours la même voix française (de préférence féminine, fr-FR) pour que la voix reste la même d'un mot à l'autre. */
     function frenchVoice() {
         var voices = window.speechSynthesis.getVoices();
+        var best = null;
+        var bestScore = -1;
         for (var i = 0; i < voices.length; i++) {
-            if (voices[i].lang && voices[i].lang.toLowerCase().indexOf('fr') === 0) {
-                return voices[i];
+            var v = voices[i];
+            var lang = (v.lang || '').toLowerCase().replace('_', '-');
+            if (lang.indexOf('fr') !== 0) {
+                continue;
+            }
+            var score = 1;
+            if (lang === 'fr-fr') {
+                score += 4;
+            }
+            if (FEMALE.test(v.name || '')) {
+                score += 3;
+            }
+            if (MALE.test(v.name || '')) {
+                score -= 2;
+            }
+            if (score > bestScore) {
+                best = v;
+                bestScore = score;
             }
         }
-        return null;
+        return best;
     }
 
     function parts(text, split, lines) {
@@ -92,23 +115,32 @@
                 return;
             }
             var u = new SpeechSynthesisUtterance(list[i]);
+            current = u;
             u.lang = 'fr-FR';
             u.rate = options.rate || 0.8;
             if (voice) {
                 u.voice = voice;
             }
-            u.onend = function () {
-                timer = setTimeout(function () { next(i + 1); }, 350);
-            };
-            u.onerror = function () {
-                if (myRun === runId) {
-                    stop();
+            function goOn() {
+                if (myRun !== runId) {
+                    return;
                 }
+                timer = setTimeout(function () { next(i + 1); }, options.pause || 350);
+            }
+            u.onend = goOn;
+            u.onerror = function (e) {
+                // Un mot qui échoue ne doit pas arrêter toute la liste (sauf si c'est nous qui avons arrêté)
+                if (e && (e.error === 'interrupted' || e.error === 'canceled')) {
+                    return;
+                }
+                goOn();
             };
             window.speechSynthesis.speak(u);
         }
 
-        next(0);
+        // Petit délai après l'arrêt de la lecture précédente : sinon le premier mot est parfois perdu
+        window.speechSynthesis.resume();
+        timer = setTimeout(function () { next(0); }, 80);
     }
 
     window.FFBSay = {available: available, speak: speak, stop: stop};
@@ -125,7 +157,8 @@
                 } else {
                     speak(btn.dataset.say, {button: btn, split: btn.dataset.nosplit === undefined,
                         lines: btn.dataset.lines !== undefined,
-                        rate: btn.dataset.rate ? parseFloat(btn.dataset.rate) : undefined});
+                        rate: btn.dataset.rate ? parseFloat(btn.dataset.rate) : undefined,
+                        pause: btn.dataset.pause ? parseInt(btn.dataset.pause, 10) : undefined});
                 }
             });
         });
