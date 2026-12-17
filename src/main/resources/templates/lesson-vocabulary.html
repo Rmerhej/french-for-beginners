@@ -37,7 +37,8 @@
                     <img th:if="${word.imageUrl != null and word.imageUrl != ''}"
                          th:src="${word.imageUrl}"
                          class="img-fluid rounded"
-                         style="max-height: 200px; object-fit: contain;"
+                         width="400" height="260"
+                         style="max-height: 200px; width: auto; height: auto; object-fit: contain;"
                          th:alt="${word.altText != null && !word.altText.isEmpty() ? word.altText : 'Illustration du mot : ' + word.frenchWord}"
                          loading="lazy"
                          th:attr="title=${word.frenchWord}">
