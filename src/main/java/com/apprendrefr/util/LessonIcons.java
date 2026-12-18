@@ -18,6 +18,11 @@ public final class LessonIcons {
     private static final Map<Pattern, String> ICONS = new LinkedHashMap<>();
 
     static {
+        // en premier : ces titres contiennent aussi un mot plus général (« école », « ville »…)
+        add("sante|medecin", "🩺");
+        add("presenter|identite", "🪪");
+        add("telephone|rendez", "📞");
+        add("enfant", "🧒");
         add("fruit", "🍎");
         add("legume", "🥕");
         add("vetement", "👕");

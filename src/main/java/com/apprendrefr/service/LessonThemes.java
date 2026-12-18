@@ -25,21 +25,22 @@ public final class LessonThemes {
     /** Ordre des thèmes, puis ordre des leçons dans chaque thème (titres sans accents, en majuscules). */
     private static final List<Def> DEFS = List.of(
         new Def("bases", "👋", "Les premiers mots", List.of(
-            "FORMULES DE POLITESSE", "LES COULEURS", "LES JOURS DE LA SEMAINE", "LES MOIS DE L ANNEE",
-            "LES JOURS MOIS ET DATES", "HEURE", "LES DIRECTIONS ET LA POSITION")),
+            "FORMULES DE POLITESSE", "SE PRESENTER", "LES COULEURS", "LES NOMBRES DE 11 A 100",
+            "LES JOURS DE LA SEMAINE", "LES MOIS DE L ANNEE", "LES JOURS MOIS ET DATES", "HEURE",
+            "LA METEO ET LES SAISONS", "LES DIRECTIONS ET LA POSITION")),
         new Def("personne", "🧑", "Moi et les autres", List.of(
-            "LA FAMILLE", "LES PARTIES DU CORPS", "LES EMOTIONS", "LES EMOTIONS ET LES SENTIMENTS",
+            "LA FAMILLE", "LES PARTIES DU CORPS", "LA SANTE", "LES EMOTIONS", "LES EMOTIONS ET LES SENTIMENTS",
             "LES VETEMENTS", "LES VETEMENTS ET LES ACCESSOIRES")),
         new Def("nourriture", "🍎", "Manger et cuisiner", List.of(
             "LES FRUITS", "LES LEGUMES", "LES ALIMENTS DE BASE", "LES BOISSONS", "LA CUISINE",
             "LES USTENSILES DE CUISINE", "LES GESTES DE CUISINE", "AU RESTAURANT")),
         new Def("maison", "🏠", "La maison et le logement", List.of(
             "LA MAISON", "LES OBJETS", "LA SALLE DE BAIN", "LE LOGEMENT ET LA LOCATION")),
-        new Def("ville", "🏛️", "Courses et démarches", List.of(
-            "AU SUPERMARCHE", "L ARGENT ET LES PRIX", "A LA POSTE ET A LA BANQUE",
-            "A LA MAIRIE ET A LA PREFECTURE")),
+        new Def("ville", "🏙️", "En ville : commerces, transports et démarches", List.of(
+            "LA VILLE ET LES COMMERCES", "LES TRANSPORTS EN VILLE", "AU SUPERMARCHE", "L ARGENT ET LES PRIX", "A LA POSTE ET A LA BANQUE",
+            "A LA MAIRIE ET A LA PREFECTURE", "LE TELEPHONE ET LES RENDEZ VOUS")),
         new Def("travail", "💼", "L'école et le travail", List.of(
-            "L ECOLE ET LES ETUDES", "LES PROFESSIONS", "LES METIERS", "LE TRAVAIL ET L ENTREPRISE",
+            "LES ENFANTS ET L ECOLE", "L ECOLE ET LES ETUDES", "LES PROFESSIONS", "LES METIERS", "LE TRAVAIL ET L ENTREPRISE",
             "LES TECHNOLOGIES")),
         new Def("loisirs", "🌳", "Loisirs, voyages et nature", List.of(
             "LES LOISIRS ET LES SPORTS", "LES VOYAGES ET LES VACANCES", "LA NATURE ET L ENVIRONNEMENT",

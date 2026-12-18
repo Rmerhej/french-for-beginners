@@ -48,7 +48,15 @@ class LessonIconsTest {
             "LA NATURE ET L'ENVIRONNEMENT|🌳",
             "LES JOURS DE LA SEMAINE|📅",
             "LES MOIS DE L'ANNÉE|📅",
-            "LES DIRECTIONS ET LA POSITION|🧭"
+            "LES DIRECTIONS ET LA POSITION|🧭",
+            "LA SANTÉ|🩺",
+            "SE PRÉSENTER|🪪",
+            "LES TRANSPORTS EN VILLE|🚗",
+            "LA MÉTÉO ET LES SAISONS|☀️",
+            "LES NOMBRES DE 11 À 100|🔢",
+            "LA VILLE ET LES COMMERCES|🏙️",
+            "LE TÉLÉPHONE ET LES RENDEZ-VOUS|📞",
+            "LES ENFANTS ET L'ÉCOLE|🧒"
     })
     void eachVocabularyLessonGetsItsOwnIcon(String title, String icon) {
         assertEquals(icon, LessonIcons.forTitle(title));
