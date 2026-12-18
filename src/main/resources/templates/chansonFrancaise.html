@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La chanson française</title>
+    <th:block th:replace="~{fragments/assets :: bootstrap}"></th:block>
+    <link rel="stylesheet" th:href="@{/css/lesson-header-teal.css}">
+</head>
+
+<body>
+<div th:replace="~{fragments/navbar :: navbar}"></div>
+<section class="lesson-header">
+    <div class="container">
+        <h1><span aria-hidden="true">🎵</span> La chanson française</h1>
+        <p>Des artistes et des chansons célèbres pour apprendre en musique.</p>
+    </div>
+</section>
+
+<div class="container mb-5" role="main" id="main-content">
+
+    <p class="mb-3"><a th:href="@{/cultureFrancaise}">← Culture générale</a></p>
+
+    <h2 class="section-title h3">1. Pour commencer</h2>
+
+    <p>Écouter des chansons est une bonne façon d&#x27;apprendre le français. Voici des artistes connus de plusieurs générations. Cherchez leurs chansons sur Internet et écoutez-les avec les paroles.</p>
+
+    <ul>
+        <li><span aria-hidden="true">🎤</span> Des chanteurs célèbres</li>
+        <li><span aria-hidden="true">📻</span> Des chansons classiques</li>
+        <li><span aria-hidden="true">🎶</span> Des artistes d&#x27;aujourd&#x27;hui</li>
+        <li><span aria-hidden="true">🎉</span> La Fête de la musique</li>
+    </ul>
+
+    <h2 class="section-title h3">2. Les mots importants</h2>
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover">
+            <thead>
+            <tr>
+                <th scope="col">Mot</th>
+                <th scope="col">Explication</th>
+                <th scope="col">Traduction</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td><strong>une chanson</strong></td>
+                <td>Un texte en musique. On écoute une chanson.</td>
+                <td lang="en">a song</td>
+            </tr>
+            <tr>
+                <td><strong>un chanteur, une chanteuse</strong></td>
+                <td>La personne qui chante.</td>
+                <td lang="en">a singer</td>
+            </tr>
+            <tr>
+                <td><strong>les paroles</strong></td>
+                <td>Le texte de la chanson.</td>
+                <td lang="en">the lyrics</td>
+            </tr>
+            <tr>
+                <td><strong>le refrain</strong></td>
+                <td>La partie de la chanson qui revient plusieurs fois.</td>
+                <td lang="en">the chorus</td>
+            </tr>
+            <tr>
+                <td><strong>un concert</strong></td>
+                <td>Un spectacle où un artiste chante devant le public.</td>
+                <td lang="en">a concert</td>
+            </tr>
+            <tr>
+                <td><strong>Édith Piaf</strong></td>
+                <td>Une chanteuse très célèbre. Chanson connue : « La Vie en rose ».</td>
+                <td lang="en">Édith Piaf</td>
+            </tr>
+            <tr>
+                <td><strong>Charles Aznavour</strong></td>
+                <td>Un chanteur célèbre dans le monde entier. Chanson connue : « La Bohème ».</td>
+                <td lang="en">Charles Aznavour</td>
+            </tr>
+            <tr>
+                <td><strong>Joe Dassin</strong></td>
+                <td>Chanson facile à comprendre : « Les Champs-Élysées ».</td>
+                <td lang="en">Joe Dassin</td>
+            </tr>
+            <tr>
+                <td><strong>Zaz</strong></td>
+                <td>Une chanteuse d&#x27;aujourd&#x27;hui. Chanson connue : « Je veux ».</td>
+                <td lang="en">Zaz</td>
+            </tr>
+            <tr>
+                <td><strong>Stromae</strong></td>
+                <td>Un chanteur belge. Chanson connue : « Alors on danse ».</td>
+                <td lang="en">Stromae</td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2 class="section-title h3">3. Exemples avec des phrases</h2>
+
+    <div class="example">
+        <strong>J&#x27;écoute une chanson d&#x27;Édith Piaf.</strong>
+        <div class="translation" lang="en">→ I listen to a song by Édith Piaf.</div>
+    </div>
+
+    <div class="example">
+        <strong>Je chante le refrain avec mes enfants.</strong>
+        <div class="translation" lang="en">→ I sing the chorus with my children.</div>
+    </div>
+
+    <div class="example">
+        <strong>Le 21 juin, il y a des concerts gratuits dans la rue.</strong>
+        <div class="translation" lang="en">→ On June 21st, there are free concerts in the street.</div>
+    </div>
+
+    <div class="example">
+        <strong>Je lis les paroles pour comprendre la chanson.</strong>
+        <div class="translation" lang="en">→ I read the lyrics to understand the song.</div>
+    </div>
+
+    <h2 class="section-title h3">4. Bon à savoir</h2>
+
+    <ul class="list-group mb-3">
+        <li class="list-group-item"><span aria-hidden="true">💡</span> La Fête de la musique a lieu chaque année le 21 juin : des musiciens jouent partout dans la rue, gratuitement.</li>
+        <li class="list-group-item"><span aria-hidden="true">💡</span> Pour apprendre, écoutez une chanson lente, lisez les paroles, puis chantez le refrain.</li>
+        <li class="list-group-item"><span aria-hidden="true">💡</span> La chanson française vient aussi de Belgique, de Suisse, du Québec et d&#x27;Afrique francophone.</li>
+    </ul>
+
+    <h2 class="section-title h3">5. Petit exercice</h2>
+
+    <p>Choisissez la bonne réponse.</p>
+
+    <ol>
+        <li class="mb-2">Quand a lieu la Fête de la musique ?<br>
+            <span class="me-3">a) Le 21 juin</span>
+            <span class="me-3">b) Le 14 juillet</span>
+            <span class="me-3">c) Le 1er janvier</span>
+        </li>
+        <li class="mb-2">Qui chante « La Vie en rose » ?<br>
+            <span class="me-3">a) Édith Piaf</span>
+            <span class="me-3">b) Stromae</span>
+            <span class="me-3">c) Zaz</span>
+        </li>
+        <li class="mb-2">Le texte d&#x27;une chanson s&#x27;appelle…<br>
+            <span class="me-3">a) les paroles</span>
+            <span class="me-3">b) le concert</span>
+            <span class="me-3">c) le chanteur</span>
+        </li>
+        <li class="mb-2">La partie qui revient plusieurs fois, c&#x27;est…<br>
+            <span class="me-3">a) le refrain</span>
+            <span class="me-3">b) le titre</span>
+            <span class="me-3">c) le concert</span>
+        </li>
+    </ol>
+
+    <details class="mt-3">
+        <summary class="btn btn-outline-info">Voir les réponses</summary>
+        <div class="mt-3">
+            <ol>
+                <li>a) Le 21 juin</li>
+                <li>a) Édith Piaf</li>
+                <li>a) les paroles</li>
+                <li>a) le refrain</li>
+            </ol>
+        </div>
+    </details>
+
+    <h2 class="section-title h3">Résumé</h2>
+
+    <div class="resume">
+        <ul>
+            <li>🎤 Piaf, Aznavour, Joe Dassin, Zaz, Stromae…</li>
+            <li>🎶 Paroles + refrain = bon exercice de français.</li>
+            <li>🎉 Fête de la musique : le 21 juin.</li>
+        </ul>
+    </div>
+
+</div>
+
+<div th:replace="~{fragments/back-to-top :: backToTop}"></div>
+<div th:replace="~{fragments/footer :: footer}"></div>
+<th:block th:replace="~{fragments/assets :: bootstrap-js}"></th:block>
+
+</body>
+</html>

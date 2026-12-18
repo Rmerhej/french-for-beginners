@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les grands monuments</title>
+    <th:block th:replace="~{fragments/assets :: bootstrap}"></th:block>
+    <link rel="stylesheet" th:href="@{/css/lesson-header-green.css}">
+</head>
+
+<body>
+<div th:replace="~{fragments/navbar :: navbar}"></div>
+<section class="lesson-header">
+    <div class="container">
+        <h1><span aria-hidden="true">🗼</span> Les grands monuments</h1>
+        <p>Les lieux célèbres que tout le monde connaît.</p>
+    </div>
+</section>
+
+<div class="container mb-5" role="main" id="main-content">
+
+    <p class="mb-3"><a th:href="@{/cultureFrancaise}">← Culture générale</a></p>
+
+    <h2 class="section-title h3">1. Pour commencer</h2>
+
+    <p>La France a beaucoup de monuments célèbres. Chaque année, des millions de touristes viennent les visiter.</p>
+
+    <ul>
+        <li><span aria-hidden="true">🗼</span> La tour Eiffel, à Paris</li>
+        <li><span aria-hidden="true">🏰</span> Le château de Versailles</li>
+        <li><span aria-hidden="true">⛪</span> Le Mont-Saint-Michel, en Normandie</li>
+        <li><span aria-hidden="true">🏛️</span> L&#x27;Arc de triomphe</li>
+    </ul>
+
+    <h2 class="section-title h3">2. Les mots importants</h2>
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover">
+            <thead>
+            <tr>
+                <th scope="col">Mot</th>
+                <th scope="col">Explication</th>
+                <th scope="col">Traduction</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td><strong>la tour Eiffel</strong></td>
+                <td>Une grande tour en fer construite en 1889 à Paris.</td>
+                <td lang="en">the Eiffel Tower</td>
+            </tr>
+            <tr>
+                <td><strong>l&#x27;Arc de triomphe</strong></td>
+                <td>Un grand arc en haut des Champs-Élysées, à Paris.</td>
+                <td lang="en">the Arc de Triomphe</td>
+            </tr>
+            <tr>
+                <td><strong>le château de Versailles</strong></td>
+                <td>Le palais du roi Louis XIV, près de Paris.</td>
+                <td lang="en">the Palace of Versailles</td>
+            </tr>
+            <tr>
+                <td><strong>le Mont-Saint-Michel</strong></td>
+                <td>Une abbaye sur une île, entre la Normandie et la Bretagne.</td>
+                <td lang="en">Mont-Saint-Michel</td>
+            </tr>
+            <tr>
+                <td><strong>Notre-Dame de Paris</strong></td>
+                <td>Une grande cathédrale. Elle a brûlé en 2019 et a rouvert en 2024.</td>
+                <td lang="en">Notre-Dame Cathedral</td>
+            </tr>
+            <tr>
+                <td><strong>les châteaux de la Loire</strong></td>
+                <td>Beaucoup de châteaux près du fleuve Loire, comme Chambord.</td>
+                <td lang="en">the Loire Valley castles</td>
+            </tr>
+            <tr>
+                <td><strong>le pont du Gard</strong></td>
+                <td>Un très vieux pont construit par les Romains, dans le sud de la France.</td>
+                <td lang="en">the Pont du Gard (Roman aqueduct)</td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2 class="section-title h3">3. Exemples avec des phrases</h2>
+
+    <div class="example">
+        <strong>Nous montons en haut de la tour Eiffel.</strong>
+        <div class="translation" lang="en">→ We go up to the top of the Eiffel Tower.</div>
+    </div>
+
+    <div class="example">
+        <strong>Le château de Versailles est très grand.</strong>
+        <div class="translation" lang="en">→ The Palace of Versailles is very big.</div>
+    </div>
+
+    <div class="example">
+        <strong>Le Mont-Saint-Michel est entouré par la mer.</strong>
+        <div class="translation" lang="en">→ Mont-Saint-Michel is surrounded by the sea.</div>
+    </div>
+
+    <div class="example">
+        <strong>Je visite un château de la Loire avec ma famille.</strong>
+        <div class="translation" lang="en">→ I visit a Loire Valley castle with my family.</div>
+    </div>
+
+    <h2 class="section-title h3">4. Bon à savoir</h2>
+
+    <ul class="list-group mb-3">
+        <li class="list-group-item"><span aria-hidden="true">💡</span> Certains musées sont gratuits certains jours ou pour les jeunes : vérifiez sur le site du musée.</li>
+        <li class="list-group-item"><span aria-hidden="true">💡</span> Pour les grands monuments, il vaut mieux réserver son billet sur Internet.</li>
+        <li class="list-group-item"><span aria-hidden="true">💡</span> Pendant les Journées européennes du patrimoine, en septembre, beaucoup de bâtiments ouvrent gratuitement leurs portes.</li>
+    </ul>
+
+    <h2 class="section-title h3">5. Petit exercice</h2>
+
+    <p>Choisissez la bonne réponse.</p>
+
+    <ol>
+        <li class="mb-2">Dans quelle ville est la tour Eiffel ?<br>
+            <span class="me-3">a) Paris</span>
+            <span class="me-3">b) Lyon</span>
+            <span class="me-3">c) Marseille</span>
+        </li>
+        <li class="mb-2">Qui habitait au château de Versailles ?<br>
+            <span class="me-3">a) Le roi Louis XIV</span>
+            <span class="me-3">b) Napoléon</span>
+            <span class="me-3">c) Le président</span>
+        </li>
+        <li class="mb-2">Le Mont-Saint-Michel est…<br>
+            <span class="me-3">a) une abbaye sur une île</span>
+            <span class="me-3">b) une tour en fer</span>
+            <span class="me-3">c) un pont romain</span>
+        </li>
+        <li class="mb-2">Près de quel fleuve trouve-t-on beaucoup de châteaux ?<br>
+            <span class="me-3">a) La Loire</span>
+            <span class="me-3">b) La Seine</span>
+            <span class="me-3">c) Le Rhin</span>
+        </li>
+    </ol>
+
+    <details class="mt-3">
+        <summary class="btn btn-outline-success">Voir les réponses</summary>
+        <div class="mt-3">
+            <ol>
+                <li>a) Paris</li>
+                <li>a) Le roi Louis XIV</li>
+                <li>a) une abbaye sur une île</li>
+                <li>a) La Loire</li>
+            </ol>
+        </div>
+    </details>
+
+    <h2 class="section-title h3">Résumé</h2>
+
+    <div class="resume">
+        <ul>
+            <li>🗼 Tour Eiffel (Paris, 1889).</li>
+            <li>🏰 Versailles : le château du roi Louis XIV.</li>
+            <li>⛪ Mont-Saint-Michel, Notre-Dame, châteaux de la Loire : à visiter !</li>
+        </ul>
+    </div>
+
+</div>
+
+<div th:replace="~{fragments/back-to-top :: backToTop}"></div>
+<div th:replace="~{fragments/footer :: footer}"></div>
+<th:block th:replace="~{fragments/assets :: bootstrap-js}"></th:block>
+
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les symboles de la République</title>
+    <th:block th:replace="~{fragments/assets :: bootstrap}"></th:block>
+    <link rel="stylesheet" th:href="@{/css/lesson-header-blue.css}">
+</head>
+
+<body>
+<div th:replace="~{fragments/navbar :: navbar}"></div>
+<section class="lesson-header">
+    <div class="container">
+        <h1><span aria-hidden="true">🇫🇷</span> Les symboles de la République</h1>
+        <p>Le drapeau, Marianne, la devise, l&#x27;hymne et la fête nationale.</p>
+    </div>
+</section>
+
+<div class="container mb-5" role="main" id="main-content">
+
+    <p class="mb-3"><a th:href="@{/cultureFrancaise}">← Culture générale</a></p>
+
+    <h2 class="section-title h3">1. Pour commencer</h2>
+
+    <p>La France est une République. Elle a plusieurs symboles : on les voit sur les bâtiments publics, sur les pièces de monnaie et sur les documents officiels.</p>
+
+    <ul>
+        <li><span aria-hidden="true">🇫🇷</span> Le drapeau bleu, blanc, rouge</li>
+        <li><span aria-hidden="true">👩</span> Marianne</li>
+        <li><span aria-hidden="true">✍️</span> La devise « Liberté, Égalité, Fraternité »</li>
+        <li><span aria-hidden="true">🎵</span> L&#x27;hymne national : La Marseillaise</li>
+        <li><span aria-hidden="true">🎆</span> La fête nationale : le 14 juillet</li>
+    </ul>
+
+    <h2 class="section-title h3">2. Les mots importants</h2>
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover">
+            <thead>
+            <tr>
+                <th scope="col">Mot</th>
+                <th scope="col">Explication</th>
+                <th scope="col">Traduction</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td><strong>le drapeau</strong></td>
+                <td>Il a trois bandes verticales : bleu, blanc, rouge.</td>
+                <td lang="en">the flag</td>
+            </tr>
+            <tr>
+                <td><strong>Marianne</strong></td>
+                <td>Une femme qui représente la République. Son buste est dans chaque mairie.</td>
+                <td lang="en">Marianne (symbol of the Republic)</td>
+            </tr>
+            <tr>
+                <td><strong>la devise</strong></td>
+                <td>Trois mots importants : Liberté, Égalité, Fraternité.</td>
+                <td lang="en">the motto</td>
+            </tr>
+            <tr>
+                <td><strong>l&#x27;hymne national</strong></td>
+                <td>La chanson officielle du pays : La Marseillaise.</td>
+                <td lang="en">the national anthem</td>
+            </tr>
+            <tr>
+                <td><strong>la fête nationale</strong></td>
+                <td>Le 14 juillet : défilé militaire et feux d&#x27;artifice.</td>
+                <td lang="en">the national holiday</td>
+            </tr>
+            <tr>
+                <td><strong>le coq</strong></td>
+                <td>Un animal souvent utilisé pour représenter la France, surtout dans le sport.</td>
+                <td lang="en">the rooster</td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2 class="section-title h3">3. Exemples avec des phrases</h2>
+
+    <div class="example">
+        <strong>Le drapeau français est bleu, blanc, rouge.</strong>
+        <div class="translation" lang="en">→ The French flag is blue, white and red.</div>
+    </div>
+
+    <div class="example">
+        <strong>La devise de la France est « Liberté, Égalité, Fraternité ».</strong>
+        <div class="translation" lang="en">→ The motto of France is &quot;Liberty, Equality, Fraternity&quot;.</div>
+    </div>
+
+    <div class="example">
+        <strong>Le 14 juillet, on regarde les feux d&#x27;artifice.</strong>
+        <div class="translation" lang="en">→ On July 14th, we watch the fireworks.</div>
+    </div>
+
+    <div class="example">
+        <strong>On chante La Marseillaise avant les matchs de l&#x27;équipe de France.</strong>
+        <div class="translation" lang="en">→ We sing La Marseillaise before France&#x27;s national team matches.</div>
+    </div>
+
+    <h2 class="section-title h3">4. Bon à savoir</h2>
+
+    <ul class="list-group mb-3">
+        <li class="list-group-item"><span aria-hidden="true">💡</span> La devise est écrite sur la façade des mairies et des écoles publiques.</li>
+        <li class="list-group-item"><span aria-hidden="true">💡</span> Le 14 juillet rappelle la prise de la Bastille, en 1789, au début de la Révolution française.</li>
+        <li class="list-group-item"><span aria-hidden="true">💡</span> Le défilé du 14 juillet a lieu à Paris, sur les Champs-Élysées.</li>
+    </ul>
+
+    <h2 class="section-title h3">5. Petit exercice</h2>
+
+    <p>Choisissez la bonne réponse.</p>
+
+    <ol>
+        <li class="mb-2">Quelles sont les couleurs du drapeau français ?<br>
+            <span class="me-3">a) Bleu, blanc, rouge</span>
+            <span class="me-3">b) Vert, blanc, rouge</span>
+            <span class="me-3">c) Bleu, jaune, rouge</span>
+        </li>
+        <li class="mb-2">Quelle est la devise de la France ?<br>
+            <span class="me-3">a) Liberté, Égalité, Fraternité</span>
+            <span class="me-3">b) Travail, Famille, Patrie</span>
+            <span class="me-3">c) Paix, Amour, Joie</span>
+        </li>
+        <li class="mb-2">Quel est le jour de la fête nationale ?<br>
+            <span class="me-3">a) Le 14 juillet</span>
+            <span class="me-3">b) Le 1er mai</span>
+            <span class="me-3">c) Le 25 décembre</span>
+        </li>
+        <li class="mb-2">Comment s&#x27;appelle l&#x27;hymne national ?<br>
+            <span class="me-3">a) La Marseillaise</span>
+            <span class="me-3">b) La Parisienne</span>
+            <span class="me-3">c) La Vie en rose</span>
+        </li>
+    </ol>
+
+    <details class="mt-3">
+        <summary class="btn btn-outline-primary">Voir les réponses</summary>
+        <div class="mt-3">
+            <ol>
+                <li>a) Bleu, blanc, rouge</li>
+                <li>a) Liberté, Égalité, Fraternité</li>
+                <li>a) Le 14 juillet</li>
+                <li>a) La Marseillaise</li>
+            </ol>
+        </div>
+    </details>
+
+    <h2 class="section-title h3">Résumé</h2>
+
+    <div class="resume">
+        <ul>
+            <li>🇫🇷 Drapeau : bleu, blanc, rouge.</li>
+            <li>✍️ Devise : Liberté, Égalité, Fraternité.</li>
+            <li>🎵 Hymne : La Marseillaise. 🎆 Fête nationale : le 14 juillet.</li>
+        </ul>
+    </div>
+
+</div>
+
+<div th:replace="~{fragments/back-to-top :: backToTop}"></div>
+<div th:replace="~{fragments/footer :: footer}"></div>
+<th:block th:replace="~{fragments/assets :: bootstrap-js}"></th:block>
+
+</body>
+</html>

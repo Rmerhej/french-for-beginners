@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Se loger en France</title>
+    <th:block th:replace="~{fragments/assets :: bootstrap}"></th:block>
+    <link rel="stylesheet" th:href="@{/css/lesson-header-orange.css}">
+</head>
+
+<body>
+<div th:replace="~{fragments/navbar :: navbar}"></div>
+<section class="lesson-header">
+    <div class="container">
+        <h1><span aria-hidden="true">🏠</span> Se loger en France</h1>
+        <p>Louer un logement : les mots et les règles à connaître.</p>
+    </div>
+</section>
+
+<div class="container mb-5" role="main" id="main-content">
+
+    <p class="mb-3"><a th:href="@{/cultureFrancaise}">← Culture générale</a></p>
+
+    <h2 class="section-title h3">1. Pour commencer</h2>
+
+    <p>Pour louer un appartement, on signe un contrat avec le propriétaire : le bail. Le locataire paie un loyer chaque mois et doit assurer son logement.</p>
+
+    <ul>
+        <li><span aria-hidden="true">📝</span> Le bail</li>
+        <li><span aria-hidden="true">🔑</span> L&#x27;état des lieux</li>
+        <li><span aria-hidden="true">💶</span> Le loyer et les charges</li>
+        <li><span aria-hidden="true">🛡️</span> L&#x27;assurance habitation</li>
+    </ul>
+
+    <h2 class="section-title h3">2. Les mots importants</h2>
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover">
+            <thead>
+            <tr>
+                <th scope="col">Mot</th>
+                <th scope="col">Explication</th>
+                <th scope="col">Traduction</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td><strong>le locataire</strong></td>
+                <td>La personne qui loue le logement.</td>
+                <td lang="en">the tenant</td>
+            </tr>
+            <tr>
+                <td><strong>le propriétaire</strong></td>
+                <td>La personne à qui appartient le logement.</td>
+                <td lang="en">the landlord / owner</td>
+            </tr>
+            <tr>
+                <td><strong>le bail</strong></td>
+                <td>Le contrat de location, signé par le locataire et le propriétaire.</td>
+                <td lang="en">the lease</td>
+            </tr>
+            <tr>
+                <td><strong>le dépôt de garantie</strong></td>
+                <td>Une somme payée au début. Pour un logement vide : 1 mois de loyer maximum (hors charges).</td>
+                <td lang="en">the security deposit</td>
+            </tr>
+            <tr>
+                <td><strong>l&#x27;état des lieux</strong></td>
+                <td>On vérifie ensemble l&#x27;état du logement à l&#x27;arrivée et au départ.</td>
+                <td lang="en">the inventory / check-in report</td>
+            </tr>
+            <tr>
+                <td><strong>l&#x27;assurance habitation</strong></td>
+                <td>Elle est obligatoire pour le locataire.</td>
+                <td lang="en">home insurance</td>
+            </tr>
+            <tr>
+                <td><strong>l&#x27;APL</strong></td>
+                <td>Une aide de la CAF pour payer le loyer, selon les revenus.</td>
+                <td lang="en">housing benefit</td>
+            </tr>
+            <tr>
+                <td><strong>le logement social (HLM)</strong></td>
+                <td>Un logement à loyer modéré. La demande se fait sur Internet ou à la mairie.</td>
+                <td lang="en">social housing</td>
+            </tr>
+            <tr>
+                <td><strong>le préavis</strong></td>
+                <td>Le délai pour prévenir le propriétaire avant de partir : 3 mois pour un logement vide, 1 mois dans certains cas (zone tendue, perte d&#x27;emploi…).</td>
+                <td lang="en">the notice period</td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2 class="section-title h3">3. Exemples avec des phrases</h2>
+
+    <div class="example">
+        <strong>Je signe le bail et je fais l&#x27;état des lieux.</strong>
+        <div class="translation" lang="en">→ I sign the lease and do the check-in inventory.</div>
+    </div>
+
+    <div class="example">
+        <strong>Le loyer est de 700 euros, charges comprises.</strong>
+        <div class="translation" lang="en">→ The rent is 700 euros, including service charges.</div>
+    </div>
+
+    <div class="example">
+        <strong>J&#x27;envoie mon attestation d&#x27;assurance au propriétaire.</strong>
+        <div class="translation" lang="en">→ I send my insurance certificate to the landlord.</div>
+    </div>
+
+    <div class="example">
+        <strong>J&#x27;ai fait une demande de logement social.</strong>
+        <div class="translation" lang="en">→ I applied for social housing.</div>
+    </div>
+
+    <h2 class="section-title h3">4. Bon à savoir</h2>
+
+    <ul class="list-group mb-3">
+        <li class="list-group-item"><span aria-hidden="true">💡</span> Le dépôt de garantie est souvent appelé « caution », mais la caution est en fait une personne (le garant) qui paie si le locataire ne paie pas.</li>
+        <li class="list-group-item"><span aria-hidden="true">💡</span> Faites l&#x27;état des lieux avec attention et prenez des photos : il sert à récupérer le dépôt de garantie.</li>
+        <li class="list-group-item"><span aria-hidden="true">💡</span> Pour donner son préavis, on envoie une lettre recommandée avec avis de réception, ou on la remet en main propre contre signature.</li>
+        <li class="list-group-item"><span aria-hidden="true">💡</span> Les règles peuvent changer : vérifiez sur service-public.gouv.fr.</li>
+    </ul>
+
+    <h2 class="section-title h3">5. Petit exercice</h2>
+
+    <p>Choisissez la bonne réponse.</p>
+
+    <ol>
+        <li class="mb-2">Comment s&#x27;appelle le contrat de location ?<br>
+            <span class="me-3">a) Le bail</span>
+            <span class="me-3">b) Le loyer</span>
+            <span class="me-3">c) Le préavis</span>
+        </li>
+        <li class="mb-2">Quelle assurance est obligatoire pour le locataire ?<br>
+            <span class="me-3">a) L&#x27;assurance habitation</span>
+            <span class="me-3">b) L&#x27;assurance voyage</span>
+            <span class="me-3">c) L&#x27;assurance vie</span>
+        </li>
+        <li class="mb-2">Qui verse l&#x27;APL ?<br>
+            <span class="me-3">a) La CAF</span>
+            <span class="me-3">b) Le propriétaire</span>
+            <span class="me-3">c) La banque</span>
+        </li>
+        <li class="mb-2">On vérifie l&#x27;état du logement à l&#x27;arrivée et au départ : c&#x27;est…<br>
+            <span class="me-3">a) l&#x27;état des lieux</span>
+            <span class="me-3">b) le bail</span>
+            <span class="me-3">c) le dépôt de garantie</span>
+        </li>
+    </ol>
+
+    <details class="mt-3">
+        <summary class="btn btn-outline-warning">Voir les réponses</summary>
+        <div class="mt-3">
+            <ol>
+                <li>a) Le bail</li>
+                <li>a) L&#x27;assurance habitation</li>
+                <li>a) La CAF</li>
+                <li>a) l&#x27;état des lieux</li>
+            </ol>
+        </div>
+    </details>
+
+    <h2 class="section-title h3">Résumé</h2>
+
+    <div class="resume">
+        <ul>
+            <li>📝 Bail + 🔑 état des lieux + 🛡️ assurance habitation.</li>
+            <li>💶 Loyer chaque mois ; dépôt de garantie au début.</li>
+            <li>🏢 Aides : APL (CAF) et logement social.</li>
+        </ul>
+    </div>
+
+</div>
+
+<div th:replace="~{fragments/back-to-top :: backToTop}"></div>
+<div th:replace="~{fragments/footer :: footer}"></div>
+<th:block th:replace="~{fragments/assets :: bootstrap-js}"></th:block>
+
+</body>
+</html>

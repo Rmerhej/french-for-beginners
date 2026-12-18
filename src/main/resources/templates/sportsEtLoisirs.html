@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports et loisirs en France</title>
+    <th:block th:replace="~{fragments/assets :: bootstrap}"></th:block>
+    <link rel="stylesheet" th:href="@{/css/lesson-header-blue.css}">
+</head>
+
+<body>
+<div th:replace="~{fragments/navbar :: navbar}"></div>
+<section class="lesson-header">
+    <div class="container">
+        <h1><span aria-hidden="true">⚽</span> Sports et loisirs en France</h1>
+        <p>Les sports et les jeux que les Français aiment.</p>
+    </div>
+</section>
+
+<div class="container mb-5" role="main" id="main-content">
+
+    <p class="mb-3"><a th:href="@{/cultureFrancaise}">← Culture générale</a></p>
+
+    <h2 class="section-title h3">1. Pour commencer</h2>
+
+    <p>Les Français aiment regarder et pratiquer le sport. Beaucoup de villes ont des clubs, des piscines et des terrains de sport. Paris a accueilli les Jeux olympiques et paralympiques en 2024.</p>
+
+    <ul>
+        <li><span aria-hidden="true">⚽</span> Le football</li>
+        <li><span aria-hidden="true">🚴</span> Le Tour de France</li>
+        <li><span aria-hidden="true">🎾</span> Roland-Garros</li>
+        <li><span aria-hidden="true">🏉</span> Le rugby</li>
+        <li><span aria-hidden="true">⚪</span> La pétanque</li>
+    </ul>
+
+    <h2 class="section-title h3">2. Les mots importants</h2>
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover">
+            <thead>
+            <tr>
+                <th scope="col">Mot</th>
+                <th scope="col">Explication</th>
+                <th scope="col">Traduction</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td><strong>le football</strong></td>
+                <td>Le sport le plus populaire. La France a gagné la Coupe du monde en 1998 et en 2018.</td>
+                <td lang="en">football / soccer</td>
+            </tr>
+            <tr>
+                <td><strong>le Tour de France</strong></td>
+                <td>Une grande course de vélo, chaque année en juillet.</td>
+                <td lang="en">the Tour de France</td>
+            </tr>
+            <tr>
+                <td><strong>Roland-Garros</strong></td>
+                <td>Un grand tournoi de tennis à Paris, au printemps.</td>
+                <td lang="en">the French Open (tennis)</td>
+            </tr>
+            <tr>
+                <td><strong>le rugby</strong></td>
+                <td>Un sport avec un ballon ovale, très populaire dans le sud-ouest.</td>
+                <td lang="en">rugby</td>
+            </tr>
+            <tr>
+                <td><strong>la pétanque</strong></td>
+                <td>Un jeu de boules qu&#x27;on joue dehors, surtout dans le sud.</td>
+                <td lang="en">pétanque (boules)</td>
+            </tr>
+            <tr>
+                <td><strong>un club</strong></td>
+                <td>Une association pour faire du sport avec d&#x27;autres personnes.</td>
+                <td lang="en">a club</td>
+            </tr>
+            <tr>
+                <td><strong>une licence</strong></td>
+                <td>La carte de membre d&#x27;un club de sport.</td>
+                <td lang="en">a sports licence (membership)</td>
+            </tr>
+            <tr>
+                <td><strong>un jeu de société</strong></td>
+                <td>Un jeu qu&#x27;on joue en famille ou entre amis : cartes, dominos…</td>
+                <td lang="en">a board game</td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2 class="section-title h3">3. Exemples avec des phrases</h2>
+
+    <div class="example">
+        <strong>Je regarde le match de foot à la télévision.</strong>
+        <div class="translation" lang="en">→ I watch the football match on TV.</div>
+    </div>
+
+    <div class="example">
+        <strong>Mon fils s&#x27;inscrit au club de basket.</strong>
+        <div class="translation" lang="en">→ My son is joining the basketball club.</div>
+    </div>
+
+    <div class="example">
+        <strong>Le dimanche, on joue à la pétanque au parc.</strong>
+        <div class="translation" lang="en">→ On Sundays, we play pétanque in the park.</div>
+    </div>
+
+    <div class="example">
+        <strong>En juillet, le Tour de France passe dans notre village.</strong>
+        <div class="translation" lang="en">→ In July, the Tour de France goes through our village.</div>
+    </div>
+
+    <h2 class="section-title h3">4. Bon à savoir</h2>
+
+    <ul class="list-group mb-3">
+        <li class="list-group-item"><span aria-hidden="true">💡</span> Pour inscrire un enfant dans un club, renseignez-vous à la mairie ou au forum des associations, en septembre.</li>
+        <li class="list-group-item"><span aria-hidden="true">💡</span> Certaines aides (de la CAF ou de la ville) peuvent payer une partie de l&#x27;inscription au sport.</li>
+        <li class="list-group-item"><span aria-hidden="true">💡</span> Le sport est un bon moyen de rencontrer des gens et de parler français.</li>
+    </ul>
+
+    <h2 class="section-title h3">5. Petit exercice</h2>
+
+    <p>Choisissez la bonne réponse.</p>
+
+    <ol>
+        <li class="mb-2">Quel est le sport le plus populaire en France ?<br>
+            <span class="me-3">a) Le football</span>
+            <span class="me-3">b) Le baseball</span>
+            <span class="me-3">c) Le cricket</span>
+        </li>
+        <li class="mb-2">Le Tour de France est une course de…<br>
+            <span class="me-3">a) vélo</span>
+            <span class="me-3">b) voiture</span>
+            <span class="me-3">c) chevaux</span>
+        </li>
+        <li class="mb-2">Roland-Garros est un tournoi de…<br>
+            <span class="me-3">a) tennis</span>
+            <span class="me-3">b) rugby</span>
+            <span class="me-3">c) football</span>
+        </li>
+        <li class="mb-2">Quelle ville a accueilli les Jeux olympiques de 2024 ?<br>
+            <span class="me-3">a) Paris</span>
+            <span class="me-3">b) Lyon</span>
+            <span class="me-3">c) Marseille</span>
+        </li>
+    </ol>
+
+    <details class="mt-3">
+        <summary class="btn btn-outline-primary">Voir les réponses</summary>
+        <div class="mt-3">
+            <ol>
+                <li>a) Le football</li>
+                <li>a) vélo</li>
+                <li>a) tennis</li>
+                <li>a) Paris</li>
+            </ol>
+        </div>
+    </details>
+
+    <h2 class="section-title h3">Résumé</h2>
+
+    <div class="resume">
+        <ul>
+            <li>⚽ Football (champions du monde 1998 et 2018).</li>
+            <li>🚴 Tour de France en juillet, 🎾 Roland-Garros au printemps.</li>
+            <li>🏉 Rugby, ⚪ pétanque : des sports pour tous.</li>
+        </ul>
+    </div>
+
+</div>
+
+<div th:replace="~{fragments/back-to-top :: backToTop}"></div>
+<div th:replace="~{fragments/footer :: footer}"></div>
+<th:block th:replace="~{fragments/assets :: bootstrap-js}"></th:block>
+
+</body>
+</html>

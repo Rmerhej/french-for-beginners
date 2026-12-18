@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les démarches administratives</title>
+    <th:block th:replace="~{fragments/assets :: bootstrap}"></th:block>
+    <link rel="stylesheet" th:href="@{/css/lesson-header-orange.css}">
+</head>
+
+<body>
+<div th:replace="~{fragments/navbar :: navbar}"></div>
+<section class="lesson-header">
+    <div class="container">
+        <h1><span aria-hidden="true">📋</span> Les démarches administratives</h1>
+        <p>Qui fait quoi ? Où aller pour être aidé ?</p>
+    </div>
+</section>
+
+<div class="container mb-5" role="main" id="main-content">
+
+    <p class="mb-3"><a th:href="@{/cultureFrancaise}">← Culture générale</a></p>
+
+    <h2 class="section-title h3">1. Pour commencer</h2>
+
+    <p>En France, beaucoup de démarches se font sur Internet. Mais on peut aussi être aidé par une personne, dans un espace France services ou à la mairie.</p>
+
+    <ul>
+        <li><span aria-hidden="true">🏛️</span> La mairie</li>
+        <li><span aria-hidden="true">🏢</span> La préfecture</li>
+        <li><span aria-hidden="true">👨‍👩‍👧</span> La CAF</li>
+        <li><span aria-hidden="true">🩺</span> L&#x27;Assurance maladie</li>
+        <li><span aria-hidden="true">💼</span> France Travail</li>
+        <li><span aria-hidden="true">🤝</span> France services</li>
+    </ul>
+
+    <h2 class="section-title h3">2. Les mots importants</h2>
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover">
+            <thead>
+            <tr>
+                <th scope="col">Mot</th>
+                <th scope="col">Explication</th>
+                <th scope="col">Traduction</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td><strong>la mairie</strong></td>
+                <td>État civil (naissance, mariage), inscription à l&#x27;école, listes électorales.</td>
+                <td lang="en">the town hall</td>
+            </tr>
+            <tr>
+                <td><strong>la préfecture</strong></td>
+                <td>Titres de séjour, permis de conduire, cartes grises. Beaucoup de démarches sont en ligne.</td>
+                <td lang="en">the prefecture</td>
+            </tr>
+            <tr>
+                <td><strong>la CAF</strong></td>
+                <td>La Caisse d&#x27;allocations familiales : aides pour les enfants, le logement (APL), le RSA.</td>
+                <td lang="en">the family allowance office</td>
+            </tr>
+            <tr>
+                <td><strong>l&#x27;Assurance maladie</strong></td>
+                <td>Elle rembourse les soins. Son site : ameli.fr. Téléphone : 36 46.</td>
+                <td lang="en">the national health insurance</td>
+            </tr>
+            <tr>
+                <td><strong>France Travail</strong></td>
+                <td>L&#x27;organisme qui aide à trouver un emploi (ancien nom : Pôle emploi).</td>
+                <td lang="en">the public employment service</td>
+            </tr>
+            <tr>
+                <td><strong>les impôts</strong></td>
+                <td>On déclare ses revenus chaque année sur impots.gouv.fr.</td>
+                <td lang="en">taxes</td>
+            </tr>
+            <tr>
+                <td><strong>France services</strong></td>
+                <td>Des espaces près de chez vous où un conseiller vous aide gratuitement pour vos démarches.</td>
+                <td lang="en">public service help centres</td>
+            </tr>
+            <tr>
+                <td><strong>un justificatif</strong></td>
+                <td>Un papier qui prouve quelque chose : justificatif de domicile, de revenus…</td>
+                <td lang="en">a supporting document</td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2 class="section-title h3">3. Exemples avec des phrases</h2>
+
+    <div class="example">
+        <strong>Je vais à la mairie pour inscrire mon fils à l&#x27;école.</strong>
+        <div class="translation" lang="en">→ I&#x27;m going to the town hall to enrol my son at school.</div>
+    </div>
+
+    <div class="example">
+        <strong>Je fais ma demande d&#x27;APL sur le site de la CAF.</strong>
+        <div class="translation" lang="en">→ I apply for housing benefit on the CAF website.</div>
+    </div>
+
+    <div class="example">
+        <strong>Le conseiller France services m&#x27;aide à remplir le formulaire.</strong>
+        <div class="translation" lang="en">→ The France services adviser helps me fill in the form.</div>
+    </div>
+
+    <div class="example">
+        <strong>Il faut un justificatif de domicile de moins de trois mois.</strong>
+        <div class="translation" lang="en">→ You need proof of address less than three months old.</div>
+    </div>
+
+    <h2 class="section-title h3">4. Bon à savoir</h2>
+
+    <ul class="list-group mb-3">
+        <li class="list-group-item"><span aria-hidden="true">💡</span> Les démarches sur les sites officiels (adresse en .gouv.fr, ameli.fr, caf.fr) sont gratuites. Attention aux faux sites qui demandent de l&#x27;argent !</li>
+        <li class="list-group-item"><span aria-hidden="true">💡</span> Pour trouver l&#x27;espace France services le plus proche, cherchez « France services » + le nom de votre ville.</li>
+        <li class="list-group-item"><span aria-hidden="true">💡</span> Gardez toujours une copie de vos papiers et notez votre numéro de dossier.</li>
+        <li class="list-group-item"><span aria-hidden="true">💡</span> Le service Allô Service Public (39 39) répond aux questions sur vos droits.</li>
+    </ul>
+
+    <h2 class="section-title h3">5. Petit exercice</h2>
+
+    <p>Choisissez la bonne réponse.</p>
+
+    <ol>
+        <li class="mb-2">Où inscrit-on un enfant à l&#x27;école ?<br>
+            <span class="me-3">a) À la mairie</span>
+            <span class="me-3">b) À la CAF</span>
+            <span class="me-3">c) Chez France Travail</span>
+        </li>
+        <li class="mb-2">Qui verse les aides au logement (APL) ?<br>
+            <span class="me-3">a) La CAF</span>
+            <span class="me-3">b) L&#x27;Assurance maladie</span>
+            <span class="me-3">c) La préfecture</span>
+        </li>
+        <li class="mb-2">Quel organisme aide à trouver un emploi ?<br>
+            <span class="me-3">a) France Travail</span>
+            <span class="me-3">b) La mairie</span>
+            <span class="me-3">c) Ameli</span>
+        </li>
+        <li class="mb-2">Un site officiel pour une démarche est…<br>
+            <span class="me-3">a) gratuit</span>
+            <span class="me-3">b) toujours payant</span>
+            <span class="me-3">c) interdit</span>
+        </li>
+    </ol>
+
+    <details class="mt-3">
+        <summary class="btn btn-outline-warning">Voir les réponses</summary>
+        <div class="mt-3">
+            <ol>
+                <li>a) À la mairie</li>
+                <li>a) La CAF</li>
+                <li>a) France Travail</li>
+                <li>a) gratuit</li>
+            </ol>
+        </div>
+    </details>
+
+    <h2 class="section-title h3">Résumé</h2>
+
+    <div class="resume">
+        <ul>
+            <li>🏛️ Mairie : état civil, école. 🏢 Préfecture : titres de séjour.</li>
+            <li>👨‍👩‍👧 CAF : aides. 🩺 Ameli : santé. 💼 France Travail : emploi.</li>
+            <li>🤝 Besoin d&#x27;aide ? Un espace France services, c&#x27;est gratuit.</li>
+        </ul>
+    </div>
+
+</div>
+
+<div th:replace="~{fragments/back-to-top :: backToTop}"></div>
+<div th:replace="~{fragments/footer :: footer}"></div>
+<th:block th:replace="~{fragments/assets :: bootstrap-js}"></th:block>
+
+</body>
+</html>

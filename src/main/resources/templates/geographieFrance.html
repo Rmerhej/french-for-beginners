@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fleuves, montagnes et mers</title>
+    <th:block th:replace="~{fragments/assets :: bootstrap}"></th:block>
+    <link rel="stylesheet" th:href="@{/css/lesson-header-teal.css}">
+</head>
+
+<body>
+<div th:replace="~{fragments/navbar :: navbar}"></div>
+<section class="lesson-header">
+    <div class="container">
+        <h1><span aria-hidden="true">🏔️</span> Fleuves, montagnes et mers</h1>
+        <p>La géographie de la France en quelques mots.</p>
+    </div>
+</section>
+
+<div class="container mb-5" role="main" id="main-content">
+
+    <p class="mb-3"><a th:href="@{/cultureFrancaise}">← Culture générale</a></p>
+
+    <h2 class="section-title h3">1. Pour commencer</h2>
+
+    <p>La France métropolitaine a la forme d&#x27;un hexagone (six côtés). Elle a des montagnes, de grands fleuves et quatre mers ou océans. La France a aussi des territoires d&#x27;outre-mer.</p>
+
+    <ul>
+        <li><span aria-hidden="true">🌊</span> Quatre mers et océans</li>
+        <li><span aria-hidden="true">🏞️</span> Quatre grands fleuves</li>
+        <li><span aria-hidden="true">🏔️</span> De hautes montagnes</li>
+        <li><span aria-hidden="true">🏝️</span> Des territoires d&#x27;outre-mer</li>
+    </ul>
+
+    <h2 class="section-title h3">2. Les mots importants</h2>
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover">
+            <thead>
+            <tr>
+                <th scope="col">Mot</th>
+                <th scope="col">Explication</th>
+                <th scope="col">Traduction</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td><strong>l&#x27;Hexagone</strong></td>
+                <td>Le surnom de la France métropolitaine, à cause de sa forme.</td>
+                <td lang="en">the Hexagon (mainland France)</td>
+            </tr>
+            <tr>
+                <td><strong>un fleuve</strong></td>
+                <td>Une grande rivière qui va jusqu&#x27;à la mer : la Seine, la Loire, le Rhône, la Garonne.</td>
+                <td lang="en">a (large) river</td>
+            </tr>
+            <tr>
+                <td><strong>une montagne</strong></td>
+                <td>Les Alpes, les Pyrénées, le Massif central, le Jura, les Vosges.</td>
+                <td lang="en">a mountain</td>
+            </tr>
+            <tr>
+                <td><strong>le mont Blanc</strong></td>
+                <td>La plus haute montagne de France, dans les Alpes.</td>
+                <td lang="en">Mont Blanc</td>
+            </tr>
+            <tr>
+                <td><strong>la mer Méditerranée</strong></td>
+                <td>La mer du sud, avec Marseille et Nice.</td>
+                <td lang="en">the Mediterranean Sea</td>
+            </tr>
+            <tr>
+                <td><strong>l&#x27;océan Atlantique</strong></td>
+                <td>L&#x27;océan de l&#x27;ouest, avec la Bretagne et Bordeaux.</td>
+                <td lang="en">the Atlantic Ocean</td>
+            </tr>
+            <tr>
+                <td><strong>la Manche</strong></td>
+                <td>La mer entre la France et l&#x27;Angleterre.</td>
+                <td lang="en">the English Channel</td>
+            </tr>
+            <tr>
+                <td><strong>l&#x27;outre-mer</strong></td>
+                <td>Les territoires loin de l&#x27;Europe : Guadeloupe, Martinique, Guyane, La Réunion, Mayotte…</td>
+                <td lang="en">French overseas territories</td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2 class="section-title h3">3. Exemples avec des phrases</h2>
+
+    <div class="example">
+        <strong>La Seine traverse Paris.</strong>
+        <div class="translation" lang="en">→ The Seine flows through Paris.</div>
+    </div>
+
+    <div class="example">
+        <strong>En hiver, nous allons skier dans les Alpes.</strong>
+        <div class="translation" lang="en">→ In winter, we go skiing in the Alps.</div>
+    </div>
+
+    <div class="example">
+        <strong>Marseille est au bord de la mer Méditerranée.</strong>
+        <div class="translation" lang="en">→ Marseille is on the Mediterranean Sea.</div>
+    </div>
+
+    <div class="example">
+        <strong>La Réunion est une île dans l&#x27;océan Indien.</strong>
+        <div class="translation" lang="en">→ La Réunion is an island in the Indian Ocean.</div>
+    </div>
+
+    <h2 class="section-title h3">4. Bon à savoir</h2>
+
+    <ul class="list-group mb-3">
+        <li class="list-group-item"><span aria-hidden="true">💡</span> La Loire est le plus long fleuve de France.</li>
+        <li class="list-group-item"><span aria-hidden="true">💡</span> Les Pyrénées sont la frontière entre la France et l&#x27;Espagne.</li>
+        <li class="list-group-item"><span aria-hidden="true">💡</span> La France métropolitaine est divisée en 13 régions.</li>
+    </ul>
+
+    <h2 class="section-title h3">5. Petit exercice</h2>
+
+    <p>Choisissez la bonne réponse.</p>
+
+    <ol>
+        <li class="mb-2">Quel fleuve traverse Paris ?<br>
+            <span class="me-3">a) La Seine</span>
+            <span class="me-3">b) La Loire</span>
+            <span class="me-3">c) Le Rhône</span>
+        </li>
+        <li class="mb-2">Où est le mont Blanc ?<br>
+            <span class="me-3">a) Dans les Alpes</span>
+            <span class="me-3">b) Dans les Pyrénées</span>
+            <span class="me-3">c) En Bretagne</span>
+        </li>
+        <li class="mb-2">Quelle mer est au sud de la France ?<br>
+            <span class="me-3">a) La mer Méditerranée</span>
+            <span class="me-3">b) La Manche</span>
+            <span class="me-3">c) La mer du Nord</span>
+        </li>
+        <li class="mb-2">Pourquoi appelle-t-on la France « l&#x27;Hexagone » ?<br>
+            <span class="me-3">a) À cause de sa forme à six côtés</span>
+            <span class="me-3">b) Parce qu&#x27;elle a six fleuves</span>
+            <span class="me-3">c) Parce qu&#x27;elle a six voisins</span>
+        </li>
+    </ol>
+
+    <details class="mt-3">
+        <summary class="btn btn-outline-info">Voir les réponses</summary>
+        <div class="mt-3">
+            <ol>
+                <li>a) La Seine</li>
+                <li>a) Dans les Alpes</li>
+                <li>a) La mer Méditerranée</li>
+                <li>a) À cause de sa forme à six côtés</li>
+            </ol>
+        </div>
+    </details>
+
+    <h2 class="section-title h3">Résumé</h2>
+
+    <div class="resume">
+        <ul>
+            <li>🏞️ Fleuves : Seine, Loire, Rhône, Garonne.</li>
+            <li>🏔️ Montagnes : Alpes (mont Blanc), Pyrénées, Massif central, Jura, Vosges.</li>
+            <li>🌊 Mers : Manche, Atlantique, Méditerranée, mer du Nord.</li>
+        </ul>
+    </div>
+
+</div>
+
+<div th:replace="~{fragments/back-to-top :: backToTop}"></div>
+<div th:replace="~{fragments/footer :: footer}"></div>
+<th:block th:replace="~{fragments/assets :: bootstrap-js}"></th:block>
+
+</body>
+</html>

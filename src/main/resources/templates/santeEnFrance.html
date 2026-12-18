@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Se soigner en France</title>
+    <th:block th:replace="~{fragments/assets :: bootstrap}"></th:block>
+    <link rel="stylesheet" th:href="@{/css/lesson-header-green.css}">
+</head>
+
+<body>
+<div th:replace="~{fragments/navbar :: navbar}"></div>
+<section class="lesson-header">
+    <div class="container">
+        <h1><span aria-hidden="true">🩺</span> Se soigner en France</h1>
+        <p>Le médecin, la carte Vitale, la pharmacie et les urgences.</p>
+    </div>
+</section>
+
+<div class="container mb-5" role="main" id="main-content">
+
+    <p class="mb-3"><a th:href="@{/cultureFrancaise}">← Culture générale</a></p>
+
+    <h2 class="section-title h3">1. Pour commencer</h2>
+
+    <p>En France, l&#x27;Assurance maladie rembourse une grande partie des soins. Une complémentaire santé (mutuelle) peut payer le reste.</p>
+
+    <ul>
+        <li><span aria-hidden="true">👨‍⚕️</span> Le médecin traitant</li>
+        <li><span aria-hidden="true">💳</span> La carte Vitale</li>
+        <li><span aria-hidden="true">💊</span> La pharmacie</li>
+        <li><span aria-hidden="true">🚑</span> Les numéros d&#x27;urgence</li>
+    </ul>
+
+    <h2 class="section-title h3">2. Les mots importants</h2>
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover">
+            <thead>
+            <tr>
+                <th scope="col">Mot</th>
+                <th scope="col">Explication</th>
+                <th scope="col">Traduction</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td><strong>le médecin traitant</strong></td>
+                <td>Le médecin que vous choisissez pour vous suivre. Il faut le déclarer pour être mieux remboursé.</td>
+                <td lang="en">the regular doctor (GP)</td>
+            </tr>
+            <tr>
+                <td><strong>la carte Vitale</strong></td>
+                <td>La carte verte de l&#x27;Assurance maladie. On la donne chez le médecin et à la pharmacie.</td>
+                <td lang="en">the health insurance card</td>
+            </tr>
+            <tr>
+                <td><strong>la mutuelle</strong></td>
+                <td>Une complémentaire santé : elle rembourse ce que l&#x27;Assurance maladie ne paie pas.</td>
+                <td lang="en">complementary health insurance</td>
+            </tr>
+            <tr>
+                <td><strong>la Complémentaire santé solidaire</strong></td>
+                <td>Une complémentaire gratuite ou peu chère pour les personnes qui ont peu de revenus.</td>
+                <td lang="en">free/low-cost complementary health cover</td>
+            </tr>
+            <tr>
+                <td><strong>une ordonnance</strong></td>
+                <td>Le papier du médecin avec les médicaments.</td>
+                <td lang="en">a prescription</td>
+            </tr>
+            <tr>
+                <td><strong>la pharmacie de garde</strong></td>
+                <td>La pharmacie ouverte la nuit, le dimanche et les jours fériés.</td>
+                <td lang="en">the duty pharmacy</td>
+            </tr>
+            <tr>
+                <td><strong>un rendez-vous</strong></td>
+                <td>On prend rendez-vous par téléphone ou sur Internet.</td>
+                <td lang="en">an appointment</td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2 class="section-title h3">3. Exemples avec des phrases</h2>
+
+    <div class="example">
+        <strong>J&#x27;ai choisi un médecin traitant près de chez moi.</strong>
+        <div class="translation" lang="en">→ I chose a regular doctor near my home.</div>
+    </div>
+
+    <div class="example">
+        <strong>N&#x27;oubliez pas votre carte Vitale.</strong>
+        <div class="translation" lang="en">→ Don&#x27;t forget your health insurance card.</div>
+    </div>
+
+    <div class="example">
+        <strong>Le dimanche, je vais à la pharmacie de garde.</strong>
+        <div class="translation" lang="en">→ On Sunday, I go to the duty pharmacy.</div>
+    </div>
+
+    <div class="example">
+        <strong>Mon fils a beaucoup de fièvre : j&#x27;appelle le 15.</strong>
+        <div class="translation" lang="en">→ My son has a high fever: I call 15.</div>
+    </div>
+
+    <h2 class="section-title h3">4. Bon à savoir</h2>
+
+    <ul class="list-group mb-3">
+        <li class="list-group-item"><span aria-hidden="true">💡</span> Numéros d&#x27;urgence (gratuits, 24 h sur 24) : 15 = Samu (urgence médicale), 17 = police, 18 = pompiers, 112 = numéro européen, 114 = par SMS pour les personnes sourdes ou malentendantes.</li>
+        <li class="list-group-item"><span aria-hidden="true">💡</span> La nuit ou le week-end, si votre médecin n&#x27;est pas disponible, le 15 peut aussi vous orienter.</li>
+        <li class="list-group-item"><span aria-hidden="true">💡</span> Sur ameli.fr, vous pouvez suivre vos remboursements et demander la Complémentaire santé solidaire.</li>
+    </ul>
+
+    <h2 class="section-title h3">5. Petit exercice</h2>
+
+    <p>Choisissez la bonne réponse.</p>
+
+    <ol>
+        <li class="mb-2">Quel numéro appeler pour une urgence médicale ?<br>
+            <span class="me-3">a) Le 15</span>
+            <span class="me-3">b) Le 17</span>
+            <span class="me-3">c) Le 36 46</span>
+        </li>
+        <li class="mb-2">Que donne-t-on chez le médecin et à la pharmacie ?<br>
+            <span class="me-3">a) La carte Vitale</span>
+            <span class="me-3">b) Le passeport</span>
+            <span class="me-3">c) La carte de transport</span>
+        </li>
+        <li class="mb-2">Le dimanche, où achète-t-on des médicaments ?<br>
+            <span class="me-3">a) À la pharmacie de garde</span>
+            <span class="me-3">b) À la mairie</span>
+            <span class="me-3">c) À la CAF</span>
+        </li>
+        <li class="mb-2">Qui paie ce que l&#x27;Assurance maladie ne rembourse pas ?<br>
+            <span class="me-3">a) La mutuelle</span>
+            <span class="me-3">b) La préfecture</span>
+            <span class="me-3">c) La banque</span>
+        </li>
+    </ol>
+
+    <details class="mt-3">
+        <summary class="btn btn-outline-success">Voir les réponses</summary>
+        <div class="mt-3">
+            <ol>
+                <li>a) Le 15</li>
+                <li>a) La carte Vitale</li>
+                <li>a) À la pharmacie de garde</li>
+                <li>a) La mutuelle</li>
+            </ol>
+        </div>
+    </details>
+
+    <h2 class="section-title h3">Résumé</h2>
+
+    <div class="resume">
+        <ul>
+            <li>👨‍⚕️ Choisir et déclarer un médecin traitant.</li>
+            <li>💳 Toujours avoir sa carte Vitale.</li>
+            <li>🚑 15 Samu · 17 police · 18 pompiers · 112 Europe.</li>
+        </ul>
+    </div>
+
+</div>
+
+<div th:replace="~{fragments/back-to-top :: backToTop}"></div>
+<div th:replace="~{fragments/footer :: footer}"></div>
+<th:block th:replace="~{fragments/assets :: bootstrap-js}"></th:block>
+
+</body>
+</html>

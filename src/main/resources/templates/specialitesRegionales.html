@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fromages et spécialités régionales</title>
+    <th:block th:replace="~{fragments/assets :: bootstrap}"></th:block>
+    <link rel="stylesheet" th:href="@{/css/lesson-header-orange.css}">
+</head>
+
+<body>
+<div th:replace="~{fragments/navbar :: navbar}"></div>
+<section class="lesson-header">
+    <div class="container">
+        <h1><span aria-hidden="true">🧀</span> Fromages et spécialités régionales</h1>
+        <p>Chaque région a ses plats et ses produits.</p>
+    </div>
+</section>
+
+<div class="container mb-5" role="main" id="main-content">
+
+    <p class="mb-3"><a th:href="@{/cultureFrancaise}">← Culture générale</a></p>
+
+    <h2 class="section-title h3">1. Pour commencer</h2>
+
+    <p>La cuisine est très importante en France. Chaque région a ses spécialités. On dit souvent qu&#x27;il existe plus de 1 000 fromages en France !</p>
+
+    <ul>
+        <li><span aria-hidden="true">🥖</span> La baguette</li>
+        <li><span aria-hidden="true">🧀</span> Les fromages</li>
+        <li><span aria-hidden="true">🥘</span> Les plats régionaux</li>
+        <li><span aria-hidden="true">🍰</span> Les desserts</li>
+    </ul>
+
+    <h2 class="section-title h3">2. Les mots importants</h2>
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover">
+            <thead>
+            <tr>
+                <th scope="col">Mot</th>
+                <th scope="col">Explication</th>
+                <th scope="col">Traduction</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td><strong>la baguette</strong></td>
+                <td>Le pain long et fin. Son savoir-faire est inscrit au patrimoine de l&#x27;UNESCO depuis 2022.</td>
+                <td lang="en">the baguette</td>
+            </tr>
+            <tr>
+                <td><strong>le camembert</strong></td>
+                <td>Un fromage de Normandie.</td>
+                <td lang="en">camembert</td>
+            </tr>
+            <tr>
+                <td><strong>le comté</strong></td>
+                <td>Un fromage du Jura, à pâte dure.</td>
+                <td lang="en">comté cheese</td>
+            </tr>
+            <tr>
+                <td><strong>les crêpes</strong></td>
+                <td>Une spécialité de Bretagne. Salées, on les appelle souvent « galettes ».</td>
+                <td lang="en">crêpes / pancakes</td>
+            </tr>
+            <tr>
+                <td><strong>la choucroute</strong></td>
+                <td>Du chou avec de la viande et des pommes de terre, en Alsace.</td>
+                <td lang="en">sauerkraut dish</td>
+            </tr>
+            <tr>
+                <td><strong>la bouillabaisse</strong></td>
+                <td>Une soupe de poissons de Marseille.</td>
+                <td lang="en">fish soup from Marseille</td>
+            </tr>
+            <tr>
+                <td><strong>la ratatouille</strong></td>
+                <td>Des légumes cuits ensemble (courgettes, aubergines, tomates, poivrons), en Provence.</td>
+                <td lang="en">vegetable stew</td>
+            </tr>
+            <tr>
+                <td><strong>la quiche lorraine</strong></td>
+                <td>Une tarte salée aux œufs et à la crème, en Lorraine.</td>
+                <td lang="en">quiche lorraine</td>
+            </tr>
+            <tr>
+                <td><strong>la tarte Tatin</strong></td>
+                <td>Une tarte aux pommes cuite à l&#x27;envers.</td>
+                <td lang="en">upside-down apple tart</td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2 class="section-title h3">3. Exemples avec des phrases</h2>
+
+    <div class="example">
+        <strong>Je voudrais une baguette bien cuite, s&#x27;il vous plaît.</strong>
+        <div class="translation" lang="en">→ I would like a well-baked baguette, please.</div>
+    </div>
+
+    <div class="example">
+        <strong>En Bretagne, nous mangeons des crêpes.</strong>
+        <div class="translation" lang="en">→ In Brittany, we eat crêpes.</div>
+    </div>
+
+    <div class="example">
+        <strong>Le camembert vient de Normandie.</strong>
+        <div class="translation" lang="en">→ Camembert comes from Normandy.</div>
+    </div>
+
+    <div class="example">
+        <strong>La ratatouille est un plat végétarien.</strong>
+        <div class="translation" lang="en">→ Ratatouille is a vegetarian dish.</div>
+    </div>
+
+    <h2 class="section-title h3">4. Bon à savoir</h2>
+
+    <ul class="list-group mb-3">
+        <li class="list-group-item"><span aria-hidden="true">💡</span> Le fromage se mange souvent après le plat principal et avant le dessert.</li>
+        <li class="list-group-item"><span aria-hidden="true">💡</span> Beaucoup de plats régionaux contiennent du porc ou de l&#x27;alcool (choucroute, quiche lorraine…). Au restaurant, on peut demander : « Il y a du porc dans ce plat ? »</li>
+        <li class="list-group-item"><span aria-hidden="true">💡</span> Le marché est le meilleur endroit pour goûter les produits de la région.</li>
+    </ul>
+
+    <h2 class="section-title h3">5. Petit exercice</h2>
+
+    <p>Choisissez la bonne réponse.</p>
+
+    <ol>
+        <li class="mb-2">De quelle région vient la crêpe ?<br>
+            <span class="me-3">a) La Bretagne</span>
+            <span class="me-3">b) L&#x27;Alsace</span>
+            <span class="me-3">c) La Provence</span>
+        </li>
+        <li class="mb-2">La bouillabaisse est une soupe de…<br>
+            <span class="me-3">a) poissons</span>
+            <span class="me-3">b) légumes</span>
+            <span class="me-3">c) fromage</span>
+        </li>
+        <li class="mb-2">Le camembert vient de…<br>
+            <span class="me-3">a) Normandie</span>
+            <span class="me-3">b) Marseille</span>
+            <span class="me-3">c) Lorraine</span>
+        </li>
+        <li class="mb-2">Quand mange-t-on souvent le fromage ?<br>
+            <span class="me-3">a) Après le plat, avant le dessert</span>
+            <span class="me-3">b) Au petit-déjeuner</span>
+            <span class="me-3">c) Avant l&#x27;entrée</span>
+        </li>
+    </ol>
+
+    <details class="mt-3">
+        <summary class="btn btn-outline-warning">Voir les réponses</summary>
+        <div class="mt-3">
+            <ol>
+                <li>a) La Bretagne</li>
+                <li>a) poissons</li>
+                <li>a) Normandie</li>
+                <li>a) Après le plat, avant le dessert</li>
+            </ol>
+        </div>
+    </details>
+
+    <h2 class="section-title h3">Résumé</h2>
+
+    <div class="resume">
+        <ul>
+            <li>🥖 La baguette, patrimoine de l&#x27;UNESCO.</li>
+            <li>🧀 Camembert (Normandie), comté (Jura)…</li>
+            <li>🥘 Crêpes (Bretagne), choucroute (Alsace), bouillabaisse (Marseille), ratatouille (Provence).</li>
+        </ul>
+    </div>
+
+</div>
+
+<div th:replace="~{fragments/back-to-top :: backToTop}"></div>
+<div th:replace="~{fragments/footer :: footer}"></div>
+<th:block th:replace="~{fragments/assets :: bootstrap-js}"></th:block>
+
+</body>
+</html>

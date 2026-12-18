@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L&#x27;école en France</title>
+    <th:block th:replace="~{fragments/assets :: bootstrap}"></th:block>
+    <link rel="stylesheet" th:href="@{/css/lesson-header-blue.css}">
+</head>
+
+<body>
+<div th:replace="~{fragments/navbar :: navbar}"></div>
+<section class="lesson-header">
+    <div class="container">
+        <h1><span aria-hidden="true">🏫</span> L&#x27;école en France</h1>
+        <p>De l&#x27;école maternelle au baccalauréat.</p>
+    </div>
+</section>
+
+<div class="container mb-5" role="main" id="main-content">
+
+    <p class="mb-3"><a th:href="@{/cultureFrancaise}">← Culture générale</a></p>
+
+    <h2 class="section-title h3">1. Pour commencer</h2>
+
+    <p>En France, l&#x27;instruction est obligatoire de 3 à 16 ans. L&#x27;école publique est gratuite et laïque. Entre 16 et 18 ans, les jeunes doivent continuer à se former (études, apprentissage, emploi…).</p>
+
+    <ul>
+        <li><span aria-hidden="true">🧸</span> L&#x27;école maternelle : 3-6 ans</li>
+        <li><span aria-hidden="true">✏️</span> L&#x27;école élémentaire : 6-11 ans</li>
+        <li><span aria-hidden="true">📘</span> Le collège : 11-15 ans</li>
+        <li><span aria-hidden="true">🎓</span> Le lycée : 15-18 ans</li>
+    </ul>
+
+    <h2 class="section-title h3">2. Les mots importants</h2>
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover">
+            <thead>
+            <tr>
+                <th scope="col">Mot</th>
+                <th scope="col">Explication</th>
+                <th scope="col">Traduction</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td><strong>l&#x27;école maternelle</strong></td>
+                <td>Petite, moyenne et grande section. On apprend à vivre ensemble et à parler.</td>
+                <td lang="en">nursery school</td>
+            </tr>
+            <tr>
+                <td><strong>l&#x27;école élémentaire</strong></td>
+                <td>Du CP au CM2. On apprend à lire, écrire et compter.</td>
+                <td lang="en">primary school</td>
+            </tr>
+            <tr>
+                <td><strong>le collège</strong></td>
+                <td>De la 6e à la 3e. À la fin : le diplôme national du brevet.</td>
+                <td lang="en">middle school</td>
+            </tr>
+            <tr>
+                <td><strong>le lycée</strong></td>
+                <td>Seconde, première, terminale. À la fin : le baccalauréat (le bac).</td>
+                <td lang="en">high school</td>
+            </tr>
+            <tr>
+                <td><strong>le CP</strong></td>
+                <td>Le cours préparatoire : la première année de l&#x27;école élémentaire, à 6 ans.</td>
+                <td lang="en">first year of primary school</td>
+            </tr>
+            <tr>
+                <td><strong>les vacances scolaires</strong></td>
+                <td>Toussaint, Noël, hiver, printemps et été. Les dates changent selon la zone (A, B ou C).</td>
+                <td lang="en">school holidays</td>
+            </tr>
+            <tr>
+                <td><strong>le carnet de liaison</strong></td>
+                <td>Un petit cahier pour communiquer entre les parents et l&#x27;école.</td>
+                <td lang="en">home-school notebook</td>
+            </tr>
+            <tr>
+                <td><strong>le périscolaire</strong></td>
+                <td>La garderie avant ou après l&#x27;école, et le centre de loisirs le mercredi.</td>
+                <td lang="en">before/after-school care</td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2 class="section-title h3">3. Exemples avec des phrases</h2>
+
+    <div class="example">
+        <strong>Ma fille entre au CP en septembre.</strong>
+        <div class="translation" lang="en">→ My daughter starts first grade in September.</div>
+    </div>
+
+    <div class="example">
+        <strong>Mon fils passe le brevet à la fin de la 3e.</strong>
+        <div class="translation" lang="en">→ My son takes the brevet at the end of year 9.</div>
+    </div>
+
+    <div class="example">
+        <strong>Je signe le carnet de liaison tous les soirs.</strong>
+        <div class="translation" lang="en">→ I sign the home-school notebook every evening.</div>
+    </div>
+
+    <div class="example">
+        <strong>Le mercredi, il va au centre de loisirs.</strong>
+        <div class="translation" lang="en">→ On Wednesdays, he goes to the leisure centre.</div>
+    </div>
+
+    <h2 class="section-title h3">4. Bon à savoir</h2>
+
+    <ul class="list-group mb-3">
+        <li class="list-group-item"><span aria-hidden="true">💡</span> Pour l&#x27;école maternelle et élémentaire, l&#x27;inscription se fait d&#x27;abord à la mairie, puis à l&#x27;école.</li>
+        <li class="list-group-item"><span aria-hidden="true">💡</span> La rentrée scolaire a lieu au début du mois de septembre.</li>
+        <li class="list-group-item"><span aria-hidden="true">💡</span> Dans beaucoup d&#x27;écoles, il n&#x27;y a pas classe le mercredi (ou le mercredi après-midi).</li>
+        <li class="list-group-item"><span aria-hidden="true">💡</span> Pour le prix de la cantine, renseignez-vous à la mairie : il dépend souvent des revenus de la famille.</li>
+    </ul>
+
+    <h2 class="section-title h3">5. Petit exercice</h2>
+
+    <p>Choisissez la bonne réponse.</p>
+
+    <ol>
+        <li class="mb-2">À quel âge l&#x27;instruction devient-elle obligatoire ?<br>
+            <span class="me-3">a) 3 ans</span>
+            <span class="me-3">b) 6 ans</span>
+            <span class="me-3">c) 11 ans</span>
+        </li>
+        <li class="mb-2">Quel diplôme passe-t-on à la fin du lycée ?<br>
+            <span class="me-3">a) Le baccalauréat</span>
+            <span class="me-3">b) Le brevet</span>
+            <span class="me-3">c) Le permis</span>
+        </li>
+        <li class="mb-2">Où inscrit-on d&#x27;abord un enfant à l&#x27;école maternelle ?<br>
+            <span class="me-3">a) À la mairie</span>
+            <span class="me-3">b) À la CAF</span>
+            <span class="me-3">c) À la préfecture</span>
+        </li>
+        <li class="mb-2">Le collège commence en…<br>
+            <span class="me-3">a) 6e</span>
+            <span class="me-3">b) CP</span>
+            <span class="me-3">c) seconde</span>
+        </li>
+    </ol>
+
+    <details class="mt-3">
+        <summary class="btn btn-outline-primary">Voir les réponses</summary>
+        <div class="mt-3">
+            <ol>
+                <li>a) 3 ans</li>
+                <li>a) Le baccalauréat</li>
+                <li>a) À la mairie</li>
+                <li>a) 6e</li>
+            </ol>
+        </div>
+    </details>
+
+    <h2 class="section-title h3">Résumé</h2>
+
+    <div class="resume">
+        <ul>
+            <li>🧸 Maternelle → ✏️ élémentaire → 📘 collège (brevet) → 🎓 lycée (bac).</li>
+            <li>📅 Instruction obligatoire de 3 à 16 ans, formation jusqu&#x27;à 18 ans.</li>
+            <li>🏛️ Inscription à la mairie.</li>
+        </ul>
+    </div>
+
+</div>
+
+<div th:replace="~{fragments/back-to-top :: backToTop}"></div>
+<div th:replace="~{fragments/footer :: footer}"></div>
+<th:block th:replace="~{fragments/assets :: bootstrap-js}"></th:block>
+
+</body>
+</html>
