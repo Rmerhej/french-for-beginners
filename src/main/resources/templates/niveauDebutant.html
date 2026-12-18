@@ -237,15 +237,21 @@
 
         </div>
 
-        <!-- Accès à toutes les leçons -->
+        <!-- Accès à toutes les leçons : bouton bien visible -->
         <div class="text-center mt-4">
 
             <a th:href="@{/lessons}"
-               class="text-primary text-decoration-none fw-bold">
+               class="btn btn-success btn-lg rounded-pill fw-bold px-4 py-3 shadow-sm">
 
-                📚 Voir l'intégralité des leçons de vocabulaire →
+                <span aria-hidden="true">📚</span>
+                <span th:text="${lessonCount != null and lessonCount > 0} ? 'Voir les ' + ${lessonCount} + ' leçons de vocabulaire' : 'Voir toutes les leçons de vocabulaire'">Voir toutes les leçons de vocabulaire</span>
+                <span aria-hidden="true">→</span>
 
             </a>
+
+            <p class="text-muted small mt-2 mb-0">
+                Rangées par thème : les premiers mots, la famille, la nourriture, la maison, le travail…
+            </p>
 
         </div>
 

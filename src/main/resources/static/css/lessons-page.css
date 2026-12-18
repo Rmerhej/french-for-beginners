@@ -17,3 +17,15 @@
     height: 180px;
     object-fit: cover;
 }
+
+/* Barre d'accès rapide aux thèmes */
+.lesson-theme-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+/* Le titre du thème ne passe pas sous la barre de navigation fixe après un clic sur un thème */
+.lesson-theme {
+    scroll-margin-top: 5rem;
+}

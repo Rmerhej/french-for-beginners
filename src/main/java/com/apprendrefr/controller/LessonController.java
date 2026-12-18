@@ -8,6 +8,7 @@ import com.apprendrefr.service.ExerciseService;
 import com.apprendrefr.service.FileUploadService;
 import com.apprendrefr.repository.UserRepository;
 import com.apprendrefr.service.LessonService;
+import com.apprendrefr.service.LessonThemes;
 import com.apprendrefr.service.ParcoursService;
 import com.apprendrefr.entity.Translation;
 import com.apprendrefr.service.TranslationService;
@@ -63,9 +64,11 @@ public class LessonController {
 
     @GetMapping("/niveauDebutant")
     public String niveauDebutant(Model model) {
-        List<Lesson> lessonsList = lessonService.findAll();
+        // Ordre par thèmes : les deux leçons affichées sont les premières du parcours (politesse, couleurs…)
+        List<Lesson> lessonsList = LessonThemes.ordered(lessonService.findAll());
 
         model.addAttribute("lessons", lessonsList);
+        model.addAttribute("lessonCount", lessonsList.size());
 
         return "niveauDebutant";
     }
@@ -82,7 +85,9 @@ public class LessonController {
 
     @GetMapping("/lessons")
     public String lessons(Model model) {
-        model.addAttribute("lessons", lessonService.findAll());
+        List<Lesson> all = lessonService.findAll();
+        model.addAttribute("lessons", LessonThemes.ordered(all));
+        model.addAttribute("themes", LessonThemes.group(all));
         return "lessons";
     }
 
