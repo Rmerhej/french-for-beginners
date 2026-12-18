@@ -22,115 +22,136 @@
     </div>
 
 
-    <div class="row g-4">
+    <!-- Accès rapide aux thèmes -->
+    <nav class="lesson-theme-nav mb-5" aria-label="Thèmes de culture générale">
+        <a href="#theme-histoire" class="btn btn-outline-primary btn-sm rounded-pill"><span aria-hidden="true">🏛️</span> Histoire et géographie</a>
+        <a href="#theme-quotidien" class="btn btn-outline-primary btn-sm rounded-pill"><span aria-hidden="true">🏠</span> Vivre en France au quotidien</a>
+        <a href="#theme-traditions" class="btn btn-outline-primary btn-sm rounded-pill"><span aria-hidden="true">🎉</span> Traditions et langue</a>
+    </nav>
 
+    <!-- Histoire et géographie -->
+    <section id="theme-histoire" class="lesson-theme mb-5" aria-labelledby="theme-title-histoire">
+        <h2 class="h4 fw-bold mb-1 pb-2 border-bottom" id="theme-title-histoire"><span aria-hidden="true" class="me-2">🏛️</span>Histoire et géographie</h2>
+        <p class="text-secondary mb-4">La France d'hier et d'aujourd'hui, ses régions et sa capitale.</p>
+        <div class="row g-4">
 
-        <div class="col-md-3 col-sm-6">
-            <article class="card h-100 border-0 shadow-sm" style="border-radius: 16px; transition: transform 0.3s ease, box-shadow 0.3s ease;">
-                <div class="card-body d-flex flex-column align-items-center text-center p-4">
-                    <div class="fs-1 mb-3">🏛️</div>
-                    <h5 class="card-title fw-bold fs-6 mb-3">Histoire de France</h5>
-                    <a th:href="@{/histoireDFrance}" class="btn btn-outline-primary btn-sm mt-auto rounded-pill w-100" aria-label="Histoire de France">
-                        Découvrir
-                    </a>
-                </div>
-            </article>
+            <div class="col-lg-4 col-sm-6">
+                <article class="card h-100 border-0 shadow-sm" style="border-radius: 16px; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                    <div class="card-body d-flex flex-column align-items-center text-center p-4">
+                        <div class="fs-1 mb-3">🏛️</div>
+                        <h3 class="card-title fw-bold fs-6 mb-3">Histoire de France</h3>
+                        <a th:href="@{/histoireDFrance}" class="btn btn-outline-primary btn-sm mt-auto rounded-pill w-100" aria-label="Histoire de France">
+                            Découvrir
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-lg-4 col-sm-6">
+                <article class="card h-100 border-0 shadow-sm" style="border-radius: 16px; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                    <div class="card-body d-flex flex-column align-items-center text-center p-4">
+                        <div class="fs-1 mb-3">🗺️</div>
+                        <h3 class="card-title fw-bold fs-6 mb-3">Les régions</h3>
+                        <a th:href="@{/lesRegions}" class="btn btn-outline-primary btn-sm mt-auto rounded-pill w-100" aria-label="Les régions">
+                            Découvrir
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-lg-4 col-sm-6">
+                <article class="card h-100 border-0 shadow-sm" style="border-radius: 16px; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                    <div class="card-body d-flex flex-column align-items-center text-center p-4">
+                        <div class="fs-1 mb-3">🗼</div>
+                        <h3 class="card-title fw-bold fs-6 mb-3">Paris et son image dans le monde</h3>
+                        <a th:href="@{/paris}" class="btn btn-outline-primary btn-sm mt-auto rounded-pill w-100" aria-label="Paris et son image dans le monde">
+                            Découvrir
+                        </a>
+                    </div>
+                </article>
+            </div>
         </div>
+    </section>
 
+    <!-- Vivre en France au quotidien -->
+    <section id="theme-quotidien" class="lesson-theme mb-5" aria-labelledby="theme-title-quotidien">
+        <h2 class="h4 fw-bold mb-1 pb-2 border-bottom" id="theme-title-quotidien"><span aria-hidden="true" class="me-2">🏠</span>Vivre en France au quotidien</h2>
+        <p class="text-secondary mb-4">Les codes utiles tous les jours : saluer, manger, se déplacer.</p>
+        <div class="row g-4">
 
-        <div class="col-md-3 col-sm-6">
-            <article class="card h-100 border-0 shadow-sm" style="border-radius: 16px; transition: transform 0.3s ease, box-shadow 0.3s ease;">
-                <div class="card-body d-flex flex-column align-items-center text-center p-4">
-                    <div class="fs-1 mb-3">💬</div>
-                    <h5 class="card-title fw-bold fs-6 mb-3">Expressions françaises et origine</h5>
-                    <a th:href="@{/expressionsFrancaises}" class="btn btn-outline-primary btn-sm mt-auto rounded-pill w-100" aria-label="Les expressions françaises et leur origine">
-                        Découvrir
-                    </a>
-                </div>
-            </article>
+            <div class="col-lg-4 col-sm-6">
+                <article class="card h-100 border-0 shadow-sm" style="border-radius: 16px; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                    <div class="card-body d-flex flex-column align-items-center text-center p-4">
+                        <div class="fs-1 mb-3">🎩</div>
+                        <h3 class="card-title fw-bold fs-6 mb-3">La politesse</h3>
+                        <a th:href="@{/politesse}" class="btn btn-outline-primary btn-sm mt-auto rounded-pill w-100" aria-label="La politesse">
+                            Découvrir
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-lg-4 col-sm-6">
+                <article class="card h-100 border-0 shadow-sm" style="border-radius: 16px; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                    <div class="card-body d-flex flex-column align-items-center text-center p-4">
+                        <div class="fs-1 mb-3">🥐</div>
+                        <h3 class="card-title fw-bold fs-6 mb-3">Les repas</h3>
+                        <a th:href="@{/lesRepas}" class="btn btn-outline-primary btn-sm mt-auto rounded-pill w-100" aria-label="Les repas">
+                            Découvrir
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-lg-4 col-sm-6">
+                <article class="card h-100 border-0 shadow-sm" style="border-radius: 16px; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                    <div class="card-body d-flex flex-column align-items-center text-center p-4">
+                        <div class="fs-1 mb-3">🚆</div>
+                        <h3 class="card-title fw-bold fs-6 mb-3">Les transports</h3>
+                        <a th:href="@{/lesTransports}" class="btn btn-outline-primary btn-sm mt-auto rounded-pill w-100" aria-label="Les transports">
+                            Découvrir
+                        </a>
+                    </div>
+                </article>
+            </div>
         </div>
+    </section>
 
+    <!-- Traditions et langue -->
+    <section id="theme-traditions" class="lesson-theme mb-5" aria-labelledby="theme-title-traditions">
+        <h2 class="h4 fw-bold mb-1 pb-2 border-bottom" id="theme-title-traditions"><span aria-hidden="true" class="me-2">🎉</span>Traditions et langue</h2>
+        <p class="text-secondary mb-4">Les fêtes de l'année et les expressions que les Français utilisent.</p>
+        <div class="row g-4">
 
-        <div class="col-md-3 col-sm-6">
-            <article class="card h-100 border-0 shadow-sm" style="border-radius: 16px; transition: transform 0.3s ease, box-shadow 0.3s ease;">
-                <div class="card-body d-flex flex-column align-items-center text-center p-4">
-                    <div class="fs-1 mb-3">🗼</div>
-                    <h5 class="card-title fw-bold fs-6 mb-3">Paris et son image dans le monde</h5>
-                    <a th:href="@{/paris}" class="btn btn-outline-primary btn-sm mt-auto rounded-pill w-100" aria-label="Paris et son image dans le monde">
-                        Découvrir
-                    </a>
-                </div>
-            </article>
+            <div class="col-lg-4 col-sm-6">
+                <article class="card h-100 border-0 shadow-sm" style="border-radius: 16px; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                    <div class="card-body d-flex flex-column align-items-center text-center p-4">
+                        <div class="fs-1 mb-3">🎉</div>
+                        <h3 class="card-title fw-bold fs-6 mb-3">Les fêtes françaises</h3>
+                        <a th:href="@{/fetesFrancaise}" class="btn btn-outline-primary btn-sm mt-auto rounded-pill w-100" aria-label="Les fêtes françaises">
+                            Découvrir
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-lg-4 col-sm-6">
+                <article class="card h-100 border-0 shadow-sm" style="border-radius: 16px; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                    <div class="card-body d-flex flex-column align-items-center text-center p-4">
+                        <div class="fs-1 mb-3">💬</div>
+                        <h3 class="card-title fw-bold fs-6 mb-3">Expressions françaises et origine</h3>
+                        <a th:href="@{/expressionsFrancaises}" class="btn btn-outline-primary btn-sm mt-auto rounded-pill w-100" aria-label="Les expressions françaises et leur origine">
+                            Découvrir
+                        </a>
+                    </div>
+                </article>
+            </div>
         </div>
+    </section>
 
-
-        <div class="col-md-3 col-sm-6">
-            <article class="card h-100 border-0 shadow-sm" style="border-radius: 16px; transition: transform 0.3s ease, box-shadow 0.3s ease;">
-                <div class="card-body d-flex flex-column align-items-center text-center p-4">
-                    <div class="fs-1 mb-3">🎉</div>
-                    <h5 class="card-title fw-bold fs-6 mb-3">Les fêtes françaises</h5>
-                    <a th:href="@{/fetesFrancaise}" class="btn btn-outline-primary btn-sm mt-auto rounded-pill w-100" aria-label="Les fêtes françaises">
-                        Découvrir
-                    </a>
-                </div>
-            </article>
-        </div>
-
-
-        <div class="col-md-3 col-sm-6">
-            <article class="card h-100 border-0 shadow-sm" style="border-radius: 16px; transition: transform 0.3s ease, box-shadow 0.3s ease;">
-                <div class="card-body d-flex flex-column align-items-center text-center p-4">
-                    <div class="fs-1 mb-3">🎩</div>
-                    <h5 class="card-title fw-bold fs-6 mb-3">La politesse</h5>
-                    <a th:href="@{/politesse}" class="btn btn-outline-primary btn-sm mt-auto rounded-pill w-100" aria-label="La politesse">
-                        Découvrir
-                    </a>
-                </div>
-            </article>
-        </div>
-
-
-        <div class="col-md-3 col-sm-6">
-            <article class="card h-100 border-0 shadow-sm" style="border-radius: 16px; transition: transform 0.3s ease, box-shadow 0.3s ease;">
-                <div class="card-body d-flex flex-column align-items-center text-center p-4">
-                    <div class="fs-1 mb-3">🗺️</div>
-                    <h5 class="card-title fw-bold fs-6 mb-3">Les régions</h5>
-                    <a th:href="@{/lesRegions}" class="btn btn-outline-primary btn-sm mt-auto rounded-pill w-100" aria-label="Les régions">
-                        Découvrir
-                    </a>
-                </div>
-            </article>
-        </div>
-
-
-        <div class="col-md-3 col-sm-6">
-            <article class="card h-100 border-0 shadow-sm" style="border-radius: 16px; transition: transform 0.3s ease, box-shadow 0.3s ease;">
-                <div class="card-body d-flex flex-column align-items-center text-center p-4">
-                    <div class="fs-1 mb-3">🚆</div>
-                    <h5 class="card-title fw-bold fs-6 mb-3">Les transports</h5>
-                    <a th:href="@{/lesTransports}" class="btn btn-outline-primary btn-sm mt-auto rounded-pill w-100" aria-label="Les transports">
-                        Découvrir
-                    </a>
-                </div>
-            </article>
-        </div>
-
-
-        <div class="col-md-3 col-sm-6">
-            <article class="card h-100 border-0 shadow-sm" style="border-radius: 16px; transition: transform 0.3s ease, box-shadow 0.3s ease;">
-                <div class="card-body d-flex flex-column align-items-center text-center p-4">
-                    <div class="fs-1 mb-3">🥐</div>
-                    <h5 class="card-title fw-bold fs-6 mb-3">Les repas</h5>
-                    <a th:href="@{/lesRepas}" class="btn btn-outline-primary btn-sm mt-auto rounded-pill w-100" aria-label="Les repas">
-                        Découvrir
-                    </a>
-                </div>
-            </article>
-        </div>
-
-    </div>
 </main>
 
+<link rel="stylesheet" th:href="@{/css/lessons-page.css}">
 <div th:replace="~{fragments/back-to-top :: backToTop}"></div>
 <div th:replace="~{fragments/footer :: footer}"></div>
 <th:block th:replace="~{fragments/assets :: bootstrap-js}"></th:block>
