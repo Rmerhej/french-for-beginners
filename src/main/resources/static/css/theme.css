@@ -647,3 +647,47 @@ textarea.form-control {
 .plan-links li { padding: .25rem 0; }
 .plan-links a { text-decoration: none; }
 .plan-links a:hover, .plan-links a:focus-visible { text-decoration: underline; }
+
+/* ---------- Mode sombre : pages de leçon et encadrés clairs ----------
+   Les feuilles lesson-header-*.css et quelques gabarits posent des fonds clairs (#f8f9fa, .bg-light…)
+   sans changer la couleur du texte : en mode sombre, le texte clair devenait invisible
+   (résumés, « Activité de discussion », en-têtes de tableau…). */
+[data-bs-theme="dark"] body {
+    background: var(--bs-body-bg);
+}
+[data-bs-theme="dark"] .resume {
+    background: var(--ffb-surface-2);
+    color: var(--bs-body-color);
+}
+[data-bs-theme="dark"] .table th {
+    background: var(--ffb-surface-2);
+    color: var(--bs-body-color);
+}
+[data-bs-theme="dark"] .translation {
+    color: var(--bs-secondary-color);
+}
+[data-bs-theme="dark"] .bg-light:not(.badge),
+[data-bs-theme="dark"] .bg-white:not(.badge) {
+    background-color: var(--ffb-surface-2) !important;
+    color: var(--bs-body-color);
+}
+[data-bs-theme="dark"] .table-light {
+    --bs-table-bg: var(--ffb-surface-2);
+    --bs-table-color: var(--bs-body-color);
+    --bs-table-border-color: var(--ffb-border);
+    --bs-table-striped-bg: var(--ffb-surface);
+    --bs-table-hover-bg: var(--ffb-soft);
+    --bs-table-hover-color: var(--bs-body-color);
+    color: var(--bs-body-color);
+}
+[data-bs-theme="dark"] .option:hover {
+    background-color: var(--ffb-surface-2);
+}
+[data-bs-theme="dark"] .correct {
+    background-color: rgba(21, 128, 61, 0.35) !important;
+    color: var(--bs-body-color);
+}
+[data-bs-theme="dark"] .incorrect {
+    background-color: rgba(220, 53, 69, 0.3) !important;
+    color: var(--bs-body-color);
+}
