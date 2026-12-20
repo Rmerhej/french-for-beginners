@@ -25,6 +25,7 @@ public class SeoController {
     static final List<String> PUBLIC_PAGES = List.of(
             "/", "/supports-de-cours", "/about", "/contact", "/rgpd", "/accessibilite", "/aide", "/qr", "/installer", "/plan-du-site",
             "/prononciation", "/cultureFrancaise", "/themes", "/chiffresEtLettres", "/lesVerbes",
+            "/premiers-pas", "/premiers-pas/utiliser", "/premiers-pas/lettres", "/premiers-pas/mon-prenom",
             "/niveauDebutant", "/niveauConsolidation", "/niveauApprofondissement", "/lessons", "/conjugueur", "/conjugaison-par-niveau", "/testEval");
 
     private final String baseUrl;

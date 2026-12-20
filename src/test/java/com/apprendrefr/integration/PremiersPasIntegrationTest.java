@@ -8,14 +8,12 @@ import org.springframework.test.context.ActiveProfiles;
 import org.springframework.test.web.servlet.MockMvc;
 
 import static org.hamcrest.Matchers.containsString;
-import static org.hamcrest.Matchers.not;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.content;
-import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.header;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
 /**
- * Parcours « Premiers pas » (pilote) : pages ouvertes sans compte, non indexées, non listées dans le plan du site.
+ * Parcours « Premiers pas » : pages ouvertes sans compte, reliées depuis l'accueil et le menu, listées dans le plan du site.
  */
 @SpringBootTest
 @AutoConfigureMockMvc
@@ -26,10 +24,9 @@ class PremiersPasIntegrationTest {
     private MockMvc mockMvc;
 
     @Test
-    void homeIsOpenWithoutLoginAndNotIndexed() throws Exception {
+    void homeIsOpenWithoutLogin() throws Exception {
         mockMvc.perform(get("/premiers-pas"))
                 .andExpect(status().isOk())
-                .andExpect(header().string("X-Robots-Tag", containsString("noindex")))
                 .andExpect(content().string(containsString("/premiers-pas/utiliser")))
                 .andExpect(content().string(containsString("/premiers-pas/lettres")))
                 .andExpect(content().string(containsString("/premiers-pas/mon-prenom")));
@@ -39,7 +36,6 @@ class PremiersPasIntegrationTest {
     void toolModuleHasBigButtonsAndSpokenInstructions() throws Exception {
         mockMvc.perform(get("/premiers-pas/utiliser"))
                 .andExpect(status().isOk())
-                .andExpect(header().string("X-Robots-Tag", containsString("noindex")))
                 .andExpect(content().string(containsString("data-consigne=\"Touchez le cercle bleu.\"")))
                 .andExpect(content().string(containsString("/js/premiers-pas.js")))
                 .andExpect(content().string(containsString("/js/say.js")));
@@ -66,9 +62,18 @@ class PremiersPasIntegrationTest {
     }
 
     @Test
-    void pagesAreNotListedInTheSitemap() throws Exception {
+    void pagesAreListedInTheSitemap() throws Exception {
         mockMvc.perform(get("/sitemap.xml"))
                 .andExpect(status().isOk())
-                .andExpect(content().string(not(containsString("premiers-pas"))));
+                .andExpect(content().string(containsString("/premiers-pas</loc>")))
+                .andExpect(content().string(containsString("/premiers-pas/lettres</loc>")));
+    }
+
+    @Test
+    void homePageAndMenuLeadToPremiersPas() throws Exception {
+        mockMvc.perform(get("/"))
+                .andExpect(status().isOk())
+                .andExpect(content().string(containsString("href=\"/premiers-pas\"")))
+                .andExpect(content().string(containsString("Je commence")));
     }
 }
