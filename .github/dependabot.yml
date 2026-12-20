@@ -35,10 +35,14 @@ updates:
         update-types: ["version-update:semver-major"]
     labels: ["dependencies"]
 
-  # Actions GitHub utilisées par le CI
+  # Actions GitHub utilisées par le CI et le déploiement :
+  # toutes les mises à jour du mois arrivent dans UNE seule pull request
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
       interval: "monthly"
     open-pull-requests-limit: 3
+    groups:
+      github-actions:
+        patterns: ["*"]
     labels: ["dependencies"]
