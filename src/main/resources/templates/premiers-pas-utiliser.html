@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/head :: head(title='Premiers pas : toucher et écouter')}"></head>
+<body>
+<a href="#main-content" class="visually-hidden-focusable">Aller au contenu principal</a>
+<div th:replace="~{fragments/navbar :: navbar}"></div>
+
+<main id="main-content" class="container py-4 pp">
+
+    <h1 class="visually-hidden">Toucher et écouter</h1>
+
+    <div class="pp-ecrans">
+        <section class="pp-ecran" data-consigne="">
+            <button type="button" class="pp-btn pp-btn-plein pp-cercle" data-pp-suivant aria-label="Commencer">
+                <span aria-hidden="true">▶</span>
+            </button>
+        </section>
+
+        <!-- 0.1 Toucher -->
+        <section class="pp-ecran" data-consigne="Touchez le cercle bleu.">
+            <button type="button" class="pp-btn pp-btn-plein pp-cercle pp-choix" data-ok="true" aria-label="Cercle bleu">
+                <span aria-hidden="true">●</span>
+            </button>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- 0.2 Écouter, puis choisir l'image -->
+        <section class="pp-ecran" data-consigne="Écoutez. Puis touchez la bonne image.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="maison" aria-label="Écouter le mot">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix" data-pp-dire="chat" aria-label="chat">
+                    <span class="pp-image" aria-hidden="true">🐱</span>
+                </button>
+                <button type="button" class="pp-btn pp-choix" data-pp-dire="maison" data-ok="true" aria-label="maison">
+                    <span class="pp-image" aria-hidden="true">🏠</span>
+                </button>
+                <button type="button" class="pp-btn pp-choix" data-pp-dire="pomme" aria-label="pomme">
+                    <span class="pp-image" aria-hidden="true">🍎</span>
+                </button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- 0.3 Revenir en arrière -->
+        <section class="pp-ecran" data-consigne="Pour revenir en arrière, touchez la flèche.">
+            <button type="button" class="pp-btn pp-btn-plein pp-cercle pp-choix" data-ok="true" aria-label="Flèche : revenir en arrière">
+                <span aria-hidden="true">⬅️</span>
+            </button>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- 0.4 Clavier : toucher la lettre allumée -->
+        <section class="pp-ecran" data-consigne="Touchez la lettre A.">
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix" data-pp-dire="o" aria-label="lettre o"><span aria-hidden="true">O</span></button>
+                <button type="button" class="pp-btn pp-choix pp-attendue" data-pp-dire="a" data-ok="true" aria-label="lettre a"><span aria-hidden="true">A</span></button>
+                <button type="button" class="pp-btn pp-choix" data-pp-dire="u" aria-label="lettre u"><span aria-hidden="true">U</span></button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Bravo -->
+        <section class="pp-ecran" data-consigne="Bravo ! Vous savez toucher et écouter." data-pp-rester>
+            <div class="pp-image" aria-hidden="true">🎉</div>
+            <a class="pp-btn pp-btn-plein" th:href="@{/premiers-pas/lettres}" aria-label="Continuer : les lettres">
+                <span aria-hidden="true">▶</span>
+            </a>
+        </section>
+    </div>
+
+    <!-- Barre du bas : réécouter la consigne, revenir, progression -->
+    <div class="pp-barre">
+        <button type="button" class="pp-btn" data-pp-reecouter aria-label="Réécouter">
+            <span aria-hidden="true">🔊</span>
+        </button>
+        <button type="button" class="pp-btn" data-pp-precedent aria-label="Revenir en arrière" hidden>
+            <span aria-hidden="true">⬅️</span>
+        </button>
+        <div class="pp-points" aria-hidden="true"></div>
+    </div>
+</main>
+
+<div th:replace="~{fragments/footer :: footer}"></div>
+<th:block th:replace="~{fragments/assets :: bootstrap-js}"></th:block>
+<link rel="stylesheet" th:href="@{/css/premiers-pas.css(v=1)}">
+<script th:src="@{/js/say.js(v=2)}"></script>
+<script th:src="@{/js/premiers-pas.js(v=1)}"></script>
+</body>
+</html>

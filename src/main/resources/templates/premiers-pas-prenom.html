@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/head :: head(title='Premiers pas : mon prénom')}"></head>
+<body>
+<a href="#main-content" class="visually-hidden-focusable">Aller au contenu principal</a>
+<div th:replace="~{fragments/navbar :: navbar}"></div>
+
+<main id="main-content" class="container py-4 pp">
+
+    <h1 class="visually-hidden">Mon prénom</h1>
+
+    <div class="pp-ecrans">
+        <section class="pp-ecran" data-consigne="">
+            <button type="button" class="pp-btn pp-btn-plein pp-cercle" data-pp-suivant aria-label="Commencer">
+                <span aria-hidden="true">▶</span>
+            </button>
+        </section>
+
+        <!-- 4.1 Le formateur (ou l'apprenant) écrit le prénom -->
+        <section class="pp-ecran" id="pp-e-saisie" data-consigne="Écrivez le prénom. Puis touchez la flèche.">
+            <label for="pp-prenom" class="pp-saisie-aide">Prénom</label>
+            <input type="text" id="pp-prenom" class="pp-saisie" maxlength="20" autocomplete="off" autocapitalize="words" spellcheck="false">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-valider-prenom aria-label="Valider le prénom">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <!-- 4.2 Copier -->
+        <section class="pp-ecran" id="pp-e-copier" data-consigne="Copiez le prénom. Touchez les lettres, dans l'ordre.">
+            <button type="button" class="pp-btn" data-pp-dire-prenom aria-label="Écouter le prénom"><span aria-hidden="true">🔊</span></button>
+            <div class="pp-nom" aria-label="Prénom à copier"></div>
+            <div class="pp-clavier"></div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- 4.3 Reconstituer -->
+        <section class="pp-ecran" id="pp-e-reconstituer" data-consigne="Remettez les lettres dans l'ordre.">
+            <button type="button" class="pp-btn" data-pp-dire-prenom aria-label="Écouter le prénom"><span aria-hidden="true">🔊</span></button>
+            <div class="pp-nom" aria-label="Prénom à reconstituer"></div>
+            <div class="pp-rangee"></div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- 4.4 Écrire seul -->
+        <section class="pp-ecran" id="pp-e-ecrire" data-consigne="Écrivez votre prénom.">
+            <button type="button" class="pp-btn" data-pp-dire-prenom aria-label="Écouter le prénom"><span aria-hidden="true">🔊</span></button>
+            <div class="pp-nom" aria-label="Votre prénom"></div>
+            <div class="pp-clavier"></div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- 4.5 Bravo : la carte du prénom -->
+        <section class="pp-ecran" id="pp-e-bravo" data-consigne="" data-pp-rester>
+            <div class="pp-image" aria-hidden="true">🎉</div>
+            <div class="pp-carte-prenom" aria-live="polite"></div>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn" data-pp-imprimer aria-label="Imprimer ma carte"><span aria-hidden="true">🖨️</span></button>
+                <button type="button" class="pp-btn" data-pp-dire-prenom aria-label="Écouter le prénom"><span aria-hidden="true">🔊</span></button>
+                <a class="pp-btn pp-btn-plein" th:href="@{/premiers-pas}" aria-label="Retour au début"><span aria-hidden="true">🏠</span></a>
+            </div>
+        </section>
+    </div>
+
+    <!-- Barre du bas : réécouter la consigne, revenir, progression -->
+    <div class="pp-barre">
+        <button type="button" class="pp-btn" data-pp-reecouter aria-label="Réécouter">
+            <span aria-hidden="true">🔊</span>
+        </button>
+        <button type="button" class="pp-btn" data-pp-precedent aria-label="Revenir en arrière" hidden>
+            <span aria-hidden="true">⬅️</span>
+        </button>
+        <div class="pp-points" aria-hidden="true"></div>
+    </div>
+</main>
+
+<div th:replace="~{fragments/footer :: footer}"></div>
+<th:block th:replace="~{fragments/assets :: bootstrap-js}"></th:block>
+<link rel="stylesheet" th:href="@{/css/premiers-pas.css(v=1)}">
+<script th:src="@{/js/say.js(v=2)}"></script>
+<script th:src="@{/js/premiers-pas.js(v=1)}"></script>
+<script th:src="@{/js/premiers-pas-prenom.js(v=1)}"></script>
+</body>
+</html>

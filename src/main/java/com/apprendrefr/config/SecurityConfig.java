@@ -69,6 +69,8 @@ public class SecurityConfig {
             "/conjugueur", "/conjugaison-par-niveau", "/supports-de-cours", "/testEval",
             "/niveauDebutant", "/niveauConsolidation", "/niveauApprofondissement", "/lessons",
             "/themes/**",
+            // Parcours « Premiers pas » (pilote, sans compte)
+            "/premiers-pas", "/premiers-pas/**",
             // Quiz : seulement les numéros (« /quiz/my-results » reste réservé aux comptes)
             "/quiz/drag-drop", "/quiz/{id:\\d+}",
             // La France : QCM et quiz

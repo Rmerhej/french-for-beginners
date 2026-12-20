@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/head :: head(title='Premiers pas : les lettres')}"></head>
+<body>
+<a href="#main-content" class="visually-hidden-focusable">Aller au contenu principal</a>
+<div th:replace="~{fragments/navbar :: navbar}"></div>
+
+<main id="main-content" class="container py-4 pp">
+
+    <h1 class="visually-hidden">Les lettres</h1>
+
+    <div class="pp-ecrans">
+        <section class="pp-ecran" data-consigne="">
+            <button type="button" class="pp-btn pp-btn-plein pp-cercle" data-pp-suivant aria-label="Commencer">
+                <span aria-hidden="true">▶</span>
+            </button>
+        </section>
+
+        <!-- Lettre A : carte puis tracé -->
+        <section class="pp-ecran" data-consigne="Écoutez la lettre a. Puis touchez la flèche." data-pp-rester>
+            <div class="pp-grande-lettre" aria-hidden="true">A <small>a</small></div>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="a" data-pp-vitesse="0.5" aria-label="Écouter la lettre a">
+                    <span aria-hidden="true">🔊</span>
+                </button>
+                <button type="button" class="pp-btn" data-pp-dire="avion" aria-label="Écouter le mot avion">
+                    <span class="pp-image" aria-hidden="true">✈️</span>
+                    <span class="pp-mot">avion</span>
+                </button>
+            </div>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-suivant aria-label="Suivant">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <section class="pp-ecran" data-consigne="Tracez la lettre a avec le doigt.">
+            <canvas class="pp-trace" data-lettre="a" width="320" height="320" role="img" aria-label="Zone pour tracer la lettre a"></canvas>
+            <button type="button" class="pp-btn" data-pp-effacer aria-label="Effacer et recommencer">
+                <span aria-hidden="true">🔄</span>
+            </button>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Lettre E : carte puis tracé -->
+        <section class="pp-ecran" data-consigne="Écoutez la lettre e. Puis touchez la flèche." data-pp-rester>
+            <div class="pp-grande-lettre" aria-hidden="true">E <small>e</small></div>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="e" data-pp-vitesse="0.5" aria-label="Écouter la lettre e">
+                    <span aria-hidden="true">🔊</span>
+                </button>
+                <button type="button" class="pp-btn" data-pp-dire="éléphant" aria-label="Écouter le mot éléphant">
+                    <span class="pp-image" aria-hidden="true">🐘</span>
+                    <span class="pp-mot">éléphant</span>
+                </button>
+            </div>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-suivant aria-label="Suivant">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <section class="pp-ecran" data-consigne="Tracez la lettre e avec le doigt.">
+            <canvas class="pp-trace" data-lettre="e" width="320" height="320" role="img" aria-label="Zone pour tracer la lettre e"></canvas>
+            <button type="button" class="pp-btn" data-pp-effacer aria-label="Effacer et recommencer">
+                <span aria-hidden="true">🔄</span>
+            </button>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Lettre I : carte puis tracé -->
+        <section class="pp-ecran" data-consigne="Écoutez la lettre i. Puis touchez la flèche." data-pp-rester>
+            <div class="pp-grande-lettre" aria-hidden="true">I <small>i</small></div>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="i" data-pp-vitesse="0.5" aria-label="Écouter la lettre i">
+                    <span aria-hidden="true">🔊</span>
+                </button>
+                <button type="button" class="pp-btn" data-pp-dire="île" aria-label="Écouter le mot île">
+                    <span class="pp-image" aria-hidden="true">🏝️</span>
+                    <span class="pp-mot">île</span>
+                </button>
+            </div>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-suivant aria-label="Suivant">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <section class="pp-ecran" data-consigne="Tracez la lettre i avec le doigt.">
+            <canvas class="pp-trace" data-lettre="i" width="320" height="320" role="img" aria-label="Zone pour tracer la lettre i"></canvas>
+            <button type="button" class="pp-btn" data-pp-effacer aria-label="Effacer et recommencer">
+                <span aria-hidden="true">🔄</span>
+            </button>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Lettre O : carte puis tracé -->
+        <section class="pp-ecran" data-consigne="Écoutez la lettre o. Puis touchez la flèche." data-pp-rester>
+            <div class="pp-grande-lettre" aria-hidden="true">O <small>o</small></div>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="o" data-pp-vitesse="0.5" aria-label="Écouter la lettre o">
+                    <span aria-hidden="true">🔊</span>
+                </button>
+                <button type="button" class="pp-btn" data-pp-dire="orange" aria-label="Écouter le mot orange">
+                    <span class="pp-image" aria-hidden="true">🍊</span>
+                    <span class="pp-mot">orange</span>
+                </button>
+            </div>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-suivant aria-label="Suivant">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <section class="pp-ecran" data-consigne="Tracez la lettre o avec le doigt.">
+            <canvas class="pp-trace" data-lettre="o" width="320" height="320" role="img" aria-label="Zone pour tracer la lettre o"></canvas>
+            <button type="button" class="pp-btn" data-pp-effacer aria-label="Effacer et recommencer">
+                <span aria-hidden="true">🔄</span>
+            </button>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Lettre U : carte puis tracé -->
+        <section class="pp-ecran" data-consigne="Écoutez la lettre u. Puis touchez la flèche." data-pp-rester>
+            <div class="pp-grande-lettre" aria-hidden="true">U <small>u</small></div>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="u" data-pp-vitesse="0.5" aria-label="Écouter la lettre u">
+                    <span aria-hidden="true">🔊</span>
+                </button>
+                <button type="button" class="pp-btn" data-pp-dire="usine" aria-label="Écouter le mot usine">
+                    <span class="pp-image" aria-hidden="true">🏭</span>
+                    <span class="pp-mot">usine</span>
+                </button>
+            </div>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-suivant aria-label="Suivant">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <section class="pp-ecran" data-consigne="Tracez la lettre u avec le doigt.">
+            <canvas class="pp-trace" data-lettre="u" width="320" height="320" role="img" aria-label="Zone pour tracer la lettre u"></canvas>
+            <button type="button" class="pp-btn" data-pp-effacer aria-label="Effacer et recommencer">
+                <span aria-hidden="true">🔄</span>
+            </button>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Retrouver la lettre entendue : u -->
+        <section class="pp-ecran" data-consigne="Écoutez. Touchez la lettre que vous entendez.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="u" data-pp-vitesse="0.5" aria-label="Écouter la lettre">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix" data-pp-dire="a" data-pp-vitesse="0.5" aria-label="lettre a"><span aria-hidden="true">A</span></button>
+                <button type="button" class="pp-btn pp-choix" data-pp-dire="o" data-pp-vitesse="0.5" aria-label="lettre o"><span aria-hidden="true">O</span></button>
+                <button type="button" class="pp-btn pp-choix" data-pp-dire="u" data-pp-vitesse="0.5" data-ok="true" aria-label="lettre u"><span aria-hidden="true">U</span></button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Retrouver la lettre entendue : a -->
+        <section class="pp-ecran" data-consigne="Écoutez. Touchez la lettre que vous entendez.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="a" data-pp-vitesse="0.5" aria-label="Écouter la lettre">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix" data-pp-dire="a" data-pp-vitesse="0.5" data-ok="true" aria-label="lettre a"><span aria-hidden="true">A</span></button>
+                <button type="button" class="pp-btn pp-choix" data-pp-dire="e" data-pp-vitesse="0.5" aria-label="lettre e"><span aria-hidden="true">E</span></button>
+                <button type="button" class="pp-btn pp-choix" data-pp-dire="i" data-pp-vitesse="0.5" aria-label="lettre i"><span aria-hidden="true">I</span></button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Retrouver la lettre entendue : o -->
+        <section class="pp-ecran" data-consigne="Écoutez. Touchez la lettre que vous entendez.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="o" data-pp-vitesse="0.5" aria-label="Écouter la lettre">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix" data-pp-dire="e" data-pp-vitesse="0.5" aria-label="lettre e"><span aria-hidden="true">E</span></button>
+                <button type="button" class="pp-btn pp-choix" data-pp-dire="o" data-pp-vitesse="0.5" data-ok="true" aria-label="lettre o"><span aria-hidden="true">O</span></button>
+                <button type="button" class="pp-btn pp-choix" data-pp-dire="u" data-pp-vitesse="0.5" aria-label="lettre u"><span aria-hidden="true">U</span></button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Quelle est la première lettre de « orange » ? -->
+        <section class="pp-ecran" data-consigne="Écoutez le mot. Touchez la première lettre.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="orange" aria-label="Écouter le mot orange">
+                <span class="pp-image" aria-hidden="true">🍊</span>
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix" data-pp-dire="a" data-pp-vitesse="0.5" aria-label="lettre a"><span aria-hidden="true">A</span></button>
+                <button type="button" class="pp-btn pp-choix" data-pp-dire="o" data-pp-vitesse="0.5" data-ok="true" aria-label="lettre o"><span aria-hidden="true">O</span></button>
+                <button type="button" class="pp-btn pp-choix" data-pp-dire="u" data-pp-vitesse="0.5" aria-label="lettre u"><span aria-hidden="true">U</span></button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Quelle est la première lettre de « avion » ? -->
+        <section class="pp-ecran" data-consigne="Écoutez le mot. Touchez la première lettre.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="avion" aria-label="Écouter le mot avion">
+                <span class="pp-image" aria-hidden="true">✈️</span>
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix" data-pp-dire="a" data-pp-vitesse="0.5" data-ok="true" aria-label="lettre a"><span aria-hidden="true">A</span></button>
+                <button type="button" class="pp-btn pp-choix" data-pp-dire="i" data-pp-vitesse="0.5" aria-label="lettre i"><span aria-hidden="true">I</span></button>
+                <button type="button" class="pp-btn pp-choix" data-pp-dire="o" data-pp-vitesse="0.5" aria-label="lettre o"><span aria-hidden="true">O</span></button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Quelle est la première lettre de « usine » ? -->
+        <section class="pp-ecran" data-consigne="Écoutez le mot. Touchez la première lettre.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="usine" aria-label="Écouter le mot usine">
+                <span class="pp-image" aria-hidden="true">🏭</span>
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix" data-pp-dire="e" data-pp-vitesse="0.5" aria-label="lettre e"><span aria-hidden="true">E</span></button>
+                <button type="button" class="pp-btn pp-choix" data-pp-dire="i" data-pp-vitesse="0.5" aria-label="lettre i"><span aria-hidden="true">I</span></button>
+                <button type="button" class="pp-btn pp-choix" data-pp-dire="u" data-pp-vitesse="0.5" data-ok="true" aria-label="lettre u"><span aria-hidden="true">U</span></button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <section class="pp-ecran" data-consigne="Bravo ! Vous connaissez les voyelles." data-pp-rester>
+            <div class="pp-image" aria-hidden="true">🎉</div>
+            <a class="pp-btn pp-btn-plein" th:href="@{/premiers-pas/mon-prenom}" aria-label="Continuer : mon prénom">
+                <span aria-hidden="true">▶</span>
+            </a>
+        </section>
+    </div>
+
+    <!-- Barre du bas : réécouter la consigne, revenir, progression -->
+    <div class="pp-barre">
+        <button type="button" class="pp-btn" data-pp-reecouter aria-label="Réécouter">
+            <span aria-hidden="true">🔊</span>
+        </button>
+        <button type="button" class="pp-btn" data-pp-precedent aria-label="Revenir en arrière" hidden>
+            <span aria-hidden="true">⬅️</span>
+        </button>
+        <div class="pp-points" aria-hidden="true"></div>
+    </div>
+</main>
+
+<div th:replace="~{fragments/footer :: footer}"></div>
+<th:block th:replace="~{fragments/assets :: bootstrap-js}"></th:block>
+<link rel="stylesheet" th:href="@{/css/premiers-pas.css(v=1)}">
+<script th:src="@{/js/say.js(v=2)}"></script>
+<script th:src="@{/js/premiers-pas.js(v=1)}"></script>
+<script th:src="@{/js/premiers-pas-trace.js(v=1)}"></script>
+</body>
+</html>

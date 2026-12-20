@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/head :: head(title='Premiers pas')}"></head>
+<body>
+<a href="#main-content" class="visually-hidden-focusable">Aller au contenu principal</a>
+<div th:replace="~{fragments/navbar :: navbar}"></div>
+
+<main id="main-content" class="container py-4 pp">
+
+    <h1>Premiers pas</h1>
+
+    <p>
+        <button type="button" class="pp-btn" data-pp-dire="Touchez une image pour commencer." aria-label="Écouter la consigne">
+            <span aria-hidden="true">🔊</span>
+        </button>
+    </p>
+
+    <div class="pp-rangee">
+        <a class="pp-btn pp-carte" th:href="@{/premiers-pas/utiliser}">
+            <span class="pp-image" aria-hidden="true">👆</span>
+            <span class="pp-mot">Toucher et écouter</span>
+        </a>
+        <a class="pp-btn pp-carte" th:href="@{/premiers-pas/lettres}">
+            <span class="pp-image" aria-hidden="true">🔤</span>
+            <span class="pp-mot">Les lettres</span>
+        </a>
+        <a class="pp-btn pp-carte" th:href="@{/premiers-pas/mon-prenom}">
+            <span class="pp-image" aria-hidden="true">✏️</span>
+            <span class="pp-mot">Mon prénom</span>
+        </a>
+    </div>
+
+    <p class="mt-5">
+        <a th:href="@{/niveauDebutant}" class="btn btn-outline-primary">Je sais lire : niveau débutant</a>
+    </p>
+</main>
+
+<div th:replace="~{fragments/footer :: footer}"></div>
+<th:block th:replace="~{fragments/assets :: bootstrap-js}"></th:block>
+<link rel="stylesheet" th:href="@{/css/premiers-pas.css(v=1)}">
+<script th:src="@{/js/say.js(v=2)}"></script>
+<script th:src="@{/js/premiers-pas.js(v=1)}"></script>
+</body>
+</html>
