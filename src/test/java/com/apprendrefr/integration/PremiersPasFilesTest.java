@@ -16,7 +16,7 @@ class PremiersPasFilesTest {
 
     private static final Path TEMPLATES = Path.of("src/main/resources/templates");
     private static final List<String> PAGES = List.of("premiers-pas", "premiers-pas-utiliser",
-            "premiers-pas-lettres", "premiers-pas-prenom");
+            "premiers-pas-lettres", "premiers-pas-prenom", "premiers-pas-nombres", "premiers-pas-panneaux");
 
     @Test
     void everyScreenOfEveryPageHasASpokenInstruction() throws IOException {

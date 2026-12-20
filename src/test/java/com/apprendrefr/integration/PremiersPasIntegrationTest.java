@@ -29,7 +29,9 @@ class PremiersPasIntegrationTest {
                 .andExpect(status().isOk())
                 .andExpect(content().string(containsString("/premiers-pas/utiliser")))
                 .andExpect(content().string(containsString("/premiers-pas/lettres")))
-                .andExpect(content().string(containsString("/premiers-pas/mon-prenom")));
+                .andExpect(content().string(containsString("/premiers-pas/mon-prenom")))
+                .andExpect(content().string(containsString("/premiers-pas/nombres")))
+                .andExpect(content().string(containsString("/premiers-pas/panneaux")));
     }
 
     @Test
@@ -51,6 +53,27 @@ class PremiersPasIntegrationTest {
                 .andExpect(content().string(containsString("data-lettre=\"o\"")))
                 .andExpect(content().string(containsString("data-lettre=\"u\"")))
                 .andExpect(content().string(containsString("/js/premiers-pas-trace.js")));
+    }
+
+    @Test
+    void numbersModuleGoesFromZeroToOneHundred() throws Exception {
+        mockMvc.perform(get("/premiers-pas/nombres"))
+                .andExpect(status().isOk())
+                .andExpect(content().string(containsString("data-pp-dire=\"zéro\"")))
+                .andExpect(content().string(containsString("data-pp-dire=\"dix\"")))
+                .andExpect(content().string(containsString("data-pp-dire=\"quatre-vingt-dix\"")))
+                .andExpect(content().string(containsString("data-pp-dire=\"cent\"")))
+                .andExpect(content().string(containsString("/premiers-pas/panneaux")));
+    }
+
+    @Test
+    void signsModuleTeachesEverydayWords() throws Exception {
+        mockMvc.perform(get("/premiers-pas/panneaux"))
+                .andExpect(status().isOk())
+                .andExpect(content().string(containsString("Sortie")))
+                .andExpect(content().string(containsString("Pharmacie")))
+                .andExpect(content().string(containsString("Mairie")))
+                .andExpect(content().string(containsString("/niveauDebutant")));
     }
 
     @Test

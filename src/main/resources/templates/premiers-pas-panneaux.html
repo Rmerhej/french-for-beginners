@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/head :: head(title='Premiers pas : les panneaux')}"></head>
+<body>
+<a href="#main-content" class="visually-hidden-focusable">Aller au contenu principal</a>
+<div th:replace="~{fragments/navbar :: navbar}"></div>
+
+<main id="main-content" class="container py-4 pp">
+
+    <h1 class="visually-hidden">Les panneaux et les mots utiles</h1>
+
+    <div class="pp-ecrans">
+        <section class="pp-ecran" data-consigne="">
+            <button type="button" class="pp-btn pp-btn-plein pp-cercle" data-pp-suivant aria-label="Commencer">
+                <span aria-hidden="true">▶</span>
+            </button>
+        </section>
+
+        <!-- Panneau : Sortie -->
+        <section class="pp-ecran" data-consigne="Écoutez le mot. Puis touchez la flèche." data-pp-rester>
+            <div class="pp-panneau" aria-hidden="true">
+                <span class="pp-image">🚪➡️</span>
+                <span class="pp-panneau-mot">Sortie</span>
+            </div>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="Sortie" data-pp-vitesse="0.6" aria-label="Écouter le mot Sortie">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-suivant aria-label="Suivant">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <!-- Panneau : Entrée -->
+        <section class="pp-ecran" data-consigne="Écoutez le mot. Puis touchez la flèche." data-pp-rester>
+            <div class="pp-panneau" aria-hidden="true">
+                <span class="pp-image">➡️🚪</span>
+                <span class="pp-panneau-mot">Entrée</span>
+            </div>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="Entrée" data-pp-vitesse="0.6" aria-label="Écouter le mot Entrée">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-suivant aria-label="Suivant">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <!-- Panneau : Pharmacie -->
+        <section class="pp-ecran" data-consigne="Écoutez le mot. Puis touchez la flèche." data-pp-rester>
+            <div class="pp-panneau" aria-hidden="true">
+                <span class="pp-image">💊</span>
+                <span class="pp-panneau-mot">Pharmacie</span>
+            </div>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="Pharmacie" data-pp-vitesse="0.6" aria-label="Écouter le mot Pharmacie">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-suivant aria-label="Suivant">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <!-- Écoutez, touchez le panneau : Sortie -->
+        <section class="pp-ecran" data-consigne="Écoutez le mot. Touchez le bon panneau.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="Sortie" aria-label="Écouter le mot">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Entrée" aria-label="Entrée">
+                    <span class="pp-image" aria-hidden="true">➡️🚪</span>
+                    <span class="pp-mot" aria-hidden="true">Entrée</span>
+                </button>
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Pharmacie" aria-label="Pharmacie">
+                    <span class="pp-image" aria-hidden="true">💊</span>
+                    <span class="pp-mot" aria-hidden="true">Pharmacie</span>
+                </button>
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Sortie" data-ok="true" aria-label="Sortie">
+                    <span class="pp-image" aria-hidden="true">🚪➡️</span>
+                    <span class="pp-mot" aria-hidden="true">Sortie</span>
+                </button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Écoutez, touchez le panneau : Pharmacie -->
+        <section class="pp-ecran" data-consigne="Écoutez le mot. Touchez le bon panneau.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="Pharmacie" aria-label="Écouter le mot">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Entrée" aria-label="Entrée">
+                    <span class="pp-image" aria-hidden="true">➡️🚪</span>
+                    <span class="pp-mot" aria-hidden="true">Entrée</span>
+                </button>
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Pharmacie" data-ok="true" aria-label="Pharmacie">
+                    <span class="pp-image" aria-hidden="true">💊</span>
+                    <span class="pp-mot" aria-hidden="true">Pharmacie</span>
+                </button>
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Sortie" aria-label="Sortie">
+                    <span class="pp-image" aria-hidden="true">🚪➡️</span>
+                    <span class="pp-mot" aria-hidden="true">Sortie</span>
+                </button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Panneau : Mairie -->
+        <section class="pp-ecran" data-consigne="Écoutez le mot. Puis touchez la flèche." data-pp-rester>
+            <div class="pp-panneau" aria-hidden="true">
+                <span class="pp-image">🏛️</span>
+                <span class="pp-panneau-mot">Mairie</span>
+            </div>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="Mairie" data-pp-vitesse="0.6" aria-label="Écouter le mot Mairie">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-suivant aria-label="Suivant">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <!-- Panneau : Hôpital -->
+        <section class="pp-ecran" data-consigne="Écoutez le mot. Puis touchez la flèche." data-pp-rester>
+            <div class="pp-panneau" aria-hidden="true">
+                <span class="pp-image">🏥</span>
+                <span class="pp-panneau-mot">Hôpital</span>
+            </div>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="Hôpital" data-pp-vitesse="0.6" aria-label="Écouter le mot Hôpital">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-suivant aria-label="Suivant">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <!-- Panneau : Gare -->
+        <section class="pp-ecran" data-consigne="Écoutez le mot. Puis touchez la flèche." data-pp-rester>
+            <div class="pp-panneau" aria-hidden="true">
+                <span class="pp-image">🚆</span>
+                <span class="pp-panneau-mot">Gare</span>
+            </div>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="Gare" data-pp-vitesse="0.6" aria-label="Écouter le mot Gare">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-suivant aria-label="Suivant">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <!-- Écoutez, touchez le panneau : Mairie -->
+        <section class="pp-ecran" data-consigne="Écoutez le mot. Touchez le bon panneau.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="Mairie" aria-label="Écouter le mot">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Gare" aria-label="Gare">
+                    <span class="pp-image" aria-hidden="true">🚆</span>
+                    <span class="pp-mot" aria-hidden="true">Gare</span>
+                </button>
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Hôpital" aria-label="Hôpital">
+                    <span class="pp-image" aria-hidden="true">🏥</span>
+                    <span class="pp-mot" aria-hidden="true">Hôpital</span>
+                </button>
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Mairie" data-ok="true" aria-label="Mairie">
+                    <span class="pp-image" aria-hidden="true">🏛️</span>
+                    <span class="pp-mot" aria-hidden="true">Mairie</span>
+                </button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Écoutez, touchez le panneau : Gare -->
+        <section class="pp-ecran" data-consigne="Écoutez le mot. Touchez le bon panneau.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="Gare" aria-label="Écouter le mot">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Gare" data-ok="true" aria-label="Gare">
+                    <span class="pp-image" aria-hidden="true">🚆</span>
+                    <span class="pp-mot" aria-hidden="true">Gare</span>
+                </button>
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Hôpital" aria-label="Hôpital">
+                    <span class="pp-image" aria-hidden="true">🏥</span>
+                    <span class="pp-mot" aria-hidden="true">Hôpital</span>
+                </button>
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Mairie" aria-label="Mairie">
+                    <span class="pp-image" aria-hidden="true">🏛️</span>
+                    <span class="pp-mot" aria-hidden="true">Mairie</span>
+                </button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Panneau : École -->
+        <section class="pp-ecran" data-consigne="Écoutez le mot. Puis touchez la flèche." data-pp-rester>
+            <div class="pp-panneau" aria-hidden="true">
+                <span class="pp-image">🏫</span>
+                <span class="pp-panneau-mot">École</span>
+            </div>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="École" data-pp-vitesse="0.6" aria-label="Écouter le mot École">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-suivant aria-label="Suivant">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <!-- Panneau : Poste -->
+        <section class="pp-ecran" data-consigne="Écoutez le mot. Puis touchez la flèche." data-pp-rester>
+            <div class="pp-panneau" aria-hidden="true">
+                <span class="pp-image">📮</span>
+                <span class="pp-panneau-mot">Poste</span>
+            </div>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="Poste" data-pp-vitesse="0.6" aria-label="Écouter le mot Poste">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-suivant aria-label="Suivant">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <!-- Panneau : Danger -->
+        <section class="pp-ecran" data-consigne="Écoutez le mot. Puis touchez la flèche." data-pp-rester>
+            <div class="pp-panneau" aria-hidden="true">
+                <span class="pp-image">⚠️</span>
+                <span class="pp-panneau-mot">Danger</span>
+            </div>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="Danger" data-pp-vitesse="0.6" aria-label="Écouter le mot Danger">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-suivant aria-label="Suivant">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <!-- Écoutez, touchez le panneau : École -->
+        <section class="pp-ecran" data-consigne="Écoutez le mot. Touchez le bon panneau.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="École" aria-label="Écouter le mot">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Danger" aria-label="Danger">
+                    <span class="pp-image" aria-hidden="true">⚠️</span>
+                    <span class="pp-mot" aria-hidden="true">Danger</span>
+                </button>
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Poste" aria-label="Poste">
+                    <span class="pp-image" aria-hidden="true">📮</span>
+                    <span class="pp-mot" aria-hidden="true">Poste</span>
+                </button>
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="École" data-ok="true" aria-label="École">
+                    <span class="pp-image" aria-hidden="true">🏫</span>
+                    <span class="pp-mot" aria-hidden="true">École</span>
+                </button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Écoutez, touchez le panneau : Danger -->
+        <section class="pp-ecran" data-consigne="Écoutez le mot. Touchez le bon panneau.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="Danger" aria-label="Écouter le mot">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Danger" data-ok="true" aria-label="Danger">
+                    <span class="pp-image" aria-hidden="true">⚠️</span>
+                    <span class="pp-mot" aria-hidden="true">Danger</span>
+                </button>
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Poste" aria-label="Poste">
+                    <span class="pp-image" aria-hidden="true">📮</span>
+                    <span class="pp-mot" aria-hidden="true">Poste</span>
+                </button>
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="École" aria-label="École">
+                    <span class="pp-image" aria-hidden="true">🏫</span>
+                    <span class="pp-mot" aria-hidden="true">École</span>
+                </button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Panneau : Toilettes -->
+        <section class="pp-ecran" data-consigne="Écoutez le mot. Puis touchez la flèche." data-pp-rester>
+            <div class="pp-panneau" aria-hidden="true">
+                <span class="pp-image">🚻</span>
+                <span class="pp-panneau-mot">Toilettes</span>
+            </div>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="Toilettes" data-pp-vitesse="0.6" aria-label="Écouter le mot Toilettes">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-suivant aria-label="Suivant">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <!-- Panneau : Police -->
+        <section class="pp-ecran" data-consigne="Écoutez le mot. Puis touchez la flèche." data-pp-rester>
+            <div class="pp-panneau" aria-hidden="true">
+                <span class="pp-image">👮</span>
+                <span class="pp-panneau-mot">Police</span>
+            </div>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="Police" data-pp-vitesse="0.6" aria-label="Écouter le mot Police">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-suivant aria-label="Suivant">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <!-- Panneau : Boulangerie -->
+        <section class="pp-ecran" data-consigne="Écoutez le mot. Puis touchez la flèche." data-pp-rester>
+            <div class="pp-panneau" aria-hidden="true">
+                <span class="pp-image">🥖</span>
+                <span class="pp-panneau-mot">Boulangerie</span>
+            </div>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="Boulangerie" data-pp-vitesse="0.6" aria-label="Écouter le mot Boulangerie">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-suivant aria-label="Suivant">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <!-- Écoutez, touchez le panneau : Toilettes -->
+        <section class="pp-ecran" data-consigne="Écoutez le mot. Touchez le bon panneau.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="Toilettes" aria-label="Écouter le mot">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Boulangerie" aria-label="Boulangerie">
+                    <span class="pp-image" aria-hidden="true">🥖</span>
+                    <span class="pp-mot" aria-hidden="true">Boulangerie</span>
+                </button>
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Police" aria-label="Police">
+                    <span class="pp-image" aria-hidden="true">👮</span>
+                    <span class="pp-mot" aria-hidden="true">Police</span>
+                </button>
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Toilettes" data-ok="true" aria-label="Toilettes">
+                    <span class="pp-image" aria-hidden="true">🚻</span>
+                    <span class="pp-mot" aria-hidden="true">Toilettes</span>
+                </button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Écoutez, touchez le panneau : Boulangerie -->
+        <section class="pp-ecran" data-consigne="Écoutez le mot. Touchez le bon panneau.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="Boulangerie" aria-label="Écouter le mot">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Boulangerie" data-ok="true" aria-label="Boulangerie">
+                    <span class="pp-image" aria-hidden="true">🥖</span>
+                    <span class="pp-mot" aria-hidden="true">Boulangerie</span>
+                </button>
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Police" aria-label="Police">
+                    <span class="pp-image" aria-hidden="true">👮</span>
+                    <span class="pp-mot" aria-hidden="true">Police</span>
+                </button>
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Toilettes" aria-label="Toilettes">
+                    <span class="pp-image" aria-hidden="true">🚻</span>
+                    <span class="pp-mot" aria-hidden="true">Toilettes</span>
+                </button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Écoutez, touchez le panneau : Pharmacie -->
+        <section class="pp-ecran" data-consigne="Écoutez le mot. Touchez le mot que vous entendez.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="Pharmacie" aria-label="Écouter le mot">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Gare" aria-label="Gare">
+                    <span class="pp-mot" aria-hidden="true">Gare</span>
+                </button>
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Mairie" aria-label="Mairie">
+                    <span class="pp-mot" aria-hidden="true">Mairie</span>
+                </button>
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Pharmacie" data-ok="true" aria-label="Pharmacie">
+                    <span class="pp-mot" aria-hidden="true">Pharmacie</span>
+                </button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Écoutez, touchez le panneau : Sortie -->
+        <section class="pp-ecran" data-consigne="Écoutez le mot. Touchez le mot que vous entendez.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="Sortie" aria-label="Écouter le mot">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Danger" aria-label="Danger">
+                    <span class="pp-mot" aria-hidden="true">Danger</span>
+                </button>
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Entrée" aria-label="Entrée">
+                    <span class="pp-mot" aria-hidden="true">Entrée</span>
+                </button>
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Sortie" data-ok="true" aria-label="Sortie">
+                    <span class="pp-mot" aria-hidden="true">Sortie</span>
+                </button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Écoutez, touchez le panneau : Police -->
+        <section class="pp-ecran" data-consigne="Écoutez le mot. Touchez le mot que vous entendez.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="Police" aria-label="Écouter le mot">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Police" data-ok="true" aria-label="Police">
+                    <span class="pp-mot" aria-hidden="true">Police</span>
+                </button>
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Poste" aria-label="Poste">
+                    <span class="pp-mot" aria-hidden="true">Poste</span>
+                </button>
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="École" aria-label="École">
+                    <span class="pp-mot" aria-hidden="true">École</span>
+                </button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Écoutez, touchez le panneau : Toilettes -->
+        <section class="pp-ecran" data-consigne="Écoutez le mot. Touchez le mot que vous entendez.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="Toilettes" aria-label="Écouter le mot">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Boulangerie" aria-label="Boulangerie">
+                    <span class="pp-mot" aria-hidden="true">Boulangerie</span>
+                </button>
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Hôpital" aria-label="Hôpital">
+                    <span class="pp-mot" aria-hidden="true">Hôpital</span>
+                </button>
+                <button type="button" class="pp-btn pp-choix pp-choix-mot" data-pp-dire="Toilettes" data-ok="true" aria-label="Toilettes">
+                    <span class="pp-mot" aria-hidden="true">Toilettes</span>
+                </button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <section class="pp-ecran" data-consigne="Bravo ! Vous savez lire des mots utiles." data-pp-rester>
+            <div class="pp-image" aria-hidden="true">🎉</div>
+            <div class="pp-rangee">
+                <a class="pp-btn" th:href="@{/premiers-pas}" aria-label="Retour au début de Premiers pas"><span aria-hidden="true">🏠</span></a>
+                <a class="pp-btn pp-btn-plein" th:href="@{/niveauDebutant}" aria-label="Continuer : niveau débutant, pour ceux qui savent lire"><span aria-hidden="true">📘</span></a>
+            </div>
+        </section>
+    </div>
+
+    <!-- Barre du bas : réécouter la consigne, revenir, progression -->
+    <div class="pp-barre">
+        <button type="button" class="pp-btn" data-pp-reecouter aria-label="Réécouter">
+            <span aria-hidden="true">🔊</span>
+        </button>
+        <button type="button" class="pp-btn" data-pp-precedent aria-label="Revenir en arrière" hidden>
+            <span aria-hidden="true">⬅️</span>
+        </button>
+        <div class="pp-points" aria-hidden="true"></div>
+    </div>
+</main>
+
+<div th:replace="~{fragments/footer :: footer}"></div>
+<th:block th:replace="~{fragments/assets :: bootstrap-js}"></th:block>
+<link rel="stylesheet" th:href="@{/css/premiers-pas.css(v=2)}">
+<script th:src="@{/js/say.js(v=2)}"></script>
+<script th:src="@{/js/premiers-pas.js(v=1)}"></script>
+</body>
+</html>

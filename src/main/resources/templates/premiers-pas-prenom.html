@@ -56,7 +56,8 @@
             <div class="pp-rangee">
                 <button type="button" class="pp-btn" data-pp-imprimer aria-label="Imprimer ma carte"><span aria-hidden="true">🖨️</span></button>
                 <button type="button" class="pp-btn" data-pp-dire-prenom aria-label="Écouter le prénom"><span aria-hidden="true">🔊</span></button>
-                <a class="pp-btn pp-btn-plein" th:href="@{/premiers-pas}" aria-label="Retour au début"><span aria-hidden="true">🏠</span></a>
+                <a class="pp-btn" th:href="@{/premiers-pas}" aria-label="Retour au début"><span aria-hidden="true">🏠</span></a>
+                <a class="pp-btn pp-btn-plein" th:href="@{/premiers-pas/nombres}" aria-label="Continuer : les nombres"><span aria-hidden="true">▶</span></a>
             </div>
         </section>
     </div>
@@ -75,7 +76,7 @@
 
 <div th:replace="~{fragments/footer :: footer}"></div>
 <th:block th:replace="~{fragments/assets :: bootstrap-js}"></th:block>
-<link rel="stylesheet" th:href="@{/css/premiers-pas.css(v=1)}">
+<link rel="stylesheet" th:href="@{/css/premiers-pas.css(v=2)}">
 <script th:src="@{/js/say.js(v=2)}"></script>
 <script th:src="@{/js/premiers-pas.js(v=1)}"></script>
 <script th:src="@{/js/premiers-pas-prenom.js(v=1)}"></script>

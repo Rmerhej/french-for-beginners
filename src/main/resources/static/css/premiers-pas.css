@@ -322,7 +322,52 @@
     background: var(--pp-fond);
 }
 
+/* Nombres : grand chiffre et petits points à compter */
+.pp-chiffre {
+    min-width: 110px;
+    font-size: 3.4rem;
+}
+
+.pp-points-nombre {
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    max-width: 110px;
+    line-height: 1.1;
+    word-break: break-all;
+}
+
+.pp-compter {
+    max-width: 480px;
+}
+
+/* Panneaux : un grand panneau vert avec l'image et le mot */
+.pp-panneau {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    min-width: min(100%, 300px);
+    padding: 1.5rem 2rem;
+    border: 6px solid #fff;
+    outline: 4px solid #0b6b3a;
+    border-radius: 18px;
+    background: #0b6b3a;
+    color: #fff;
+}
+
+.pp-panneau-mot {
+    font-size: 3rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+.pp-choix-mot {
+    min-width: 150px;
+    padding: 0.75rem 1rem;
+}
+
 @media (max-width: 480px) {
+    .pp-panneau-mot { font-size: 2.2rem; }
     .pp-grande-lettre { font-size: 6rem; }
     .pp-grande-lettre small { font-size: 4.5rem; }
     .pp-lettre { min-width: 48px; font-size: 2.6rem; }

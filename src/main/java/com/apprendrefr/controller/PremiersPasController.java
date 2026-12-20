@@ -26,6 +26,16 @@ public class PremiersPasController {
         return "premiers-pas-lettres";
     }
 
+    @GetMapping("/premiers-pas/nombres")
+    public String nombres() {
+        return "premiers-pas-nombres";
+    }
+
+    @GetMapping("/premiers-pas/panneaux")
+    public String panneaux() {
+        return "premiers-pas-panneaux";
+    }
+
     @GetMapping("/premiers-pas/mon-prenom")
     public String monPrenom() {
         return "premiers-pas-prenom";

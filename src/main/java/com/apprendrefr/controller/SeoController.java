@@ -26,6 +26,7 @@ public class SeoController {
             "/", "/supports-de-cours", "/about", "/contact", "/rgpd", "/accessibilite", "/aide", "/qr", "/installer", "/plan-du-site",
             "/prononciation", "/cultureFrancaise", "/themes", "/chiffresEtLettres", "/lesVerbes",
             "/premiers-pas", "/premiers-pas/utiliser", "/premiers-pas/lettres", "/premiers-pas/mon-prenom",
+            "/premiers-pas/nombres", "/premiers-pas/panneaux",
             "/niveauDebutant", "/niveauConsolidation", "/niveauApprofondissement", "/lessons", "/conjugueur", "/conjugaison-par-niveau", "/testEval");
 
     private final String baseUrl;

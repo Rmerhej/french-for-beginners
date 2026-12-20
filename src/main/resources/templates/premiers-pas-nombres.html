@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/head :: head(title='Premiers pas : les nombres')}"></head>
+<body>
+<a href="#main-content" class="visually-hidden-focusable">Aller au contenu principal</a>
+<div th:replace="~{fragments/navbar :: navbar}"></div>
+
+<main id="main-content" class="container py-4 pp">
+
+    <h1 class="visually-hidden">Les nombres</h1>
+
+    <div class="pp-ecrans">
+        <section class="pp-ecran" data-consigne="">
+            <button type="button" class="pp-btn pp-btn-plein pp-cercle" data-pp-suivant aria-label="Commencer">
+                <span aria-hidden="true">▶</span>
+            </button>
+        </section>
+
+        <!-- Tableau de nombres : toucher pour écouter -->
+        <section class="pp-ecran" data-consigne="Touchez un nombre pour l'écouter. Puis touchez la flèche." data-pp-rester>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-chiffre" data-pp-dire="zéro" aria-label="0">
+                    <span aria-hidden="true">0</span>
+                </button>
+                <button type="button" class="pp-btn pp-chiffre" data-pp-dire="un" aria-label="1">
+                    <span aria-hidden="true">1</span>
+                    <span class="pp-points-nombre" aria-hidden="true">●</span>
+                </button>
+                <button type="button" class="pp-btn pp-chiffre" data-pp-dire="deux" aria-label="2">
+                    <span aria-hidden="true">2</span>
+                    <span class="pp-points-nombre" aria-hidden="true">●●</span>
+                </button>
+                <button type="button" class="pp-btn pp-chiffre" data-pp-dire="trois" aria-label="3">
+                    <span aria-hidden="true">3</span>
+                    <span class="pp-points-nombre" aria-hidden="true">●●●</span>
+                </button>
+                <button type="button" class="pp-btn pp-chiffre" data-pp-dire="quatre" aria-label="4">
+                    <span aria-hidden="true">4</span>
+                    <span class="pp-points-nombre" aria-hidden="true">●●●●</span>
+                </button>
+                <button type="button" class="pp-btn pp-chiffre" data-pp-dire="cinq" aria-label="5">
+                    <span aria-hidden="true">5</span>
+                    <span class="pp-points-nombre" aria-hidden="true">●●●●●</span>
+                </button>
+            </div>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-suivant aria-label="Suivant">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <!-- Tableau de nombres : toucher pour écouter -->
+        <section class="pp-ecran" data-consigne="Touchez un nombre pour l'écouter. Puis touchez la flèche." data-pp-rester>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-chiffre" data-pp-dire="six" aria-label="6">
+                    <span aria-hidden="true">6</span>
+                    <span class="pp-points-nombre" aria-hidden="true">●●●●●●</span>
+                </button>
+                <button type="button" class="pp-btn pp-chiffre" data-pp-dire="sept" aria-label="7">
+                    <span aria-hidden="true">7</span>
+                    <span class="pp-points-nombre" aria-hidden="true">●●●●●●●</span>
+                </button>
+                <button type="button" class="pp-btn pp-chiffre" data-pp-dire="huit" aria-label="8">
+                    <span aria-hidden="true">8</span>
+                    <span class="pp-points-nombre" aria-hidden="true">●●●●●●●●</span>
+                </button>
+                <button type="button" class="pp-btn pp-chiffre" data-pp-dire="neuf" aria-label="9">
+                    <span aria-hidden="true">9</span>
+                    <span class="pp-points-nombre" aria-hidden="true">●●●●●●●●●</span>
+                </button>
+                <button type="button" class="pp-btn pp-chiffre" data-pp-dire="dix" aria-label="10">
+                    <span aria-hidden="true">10</span>
+                    <span class="pp-points-nombre" aria-hidden="true">●●●●●●●●●●</span>
+                </button>
+            </div>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-suivant aria-label="Suivant">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <!-- Écoutez, touchez le nombre : 3 -->
+        <section class="pp-ecran" data-consigne="Écoutez. Touchez le nombre que vous entendez.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="trois" aria-label="Écouter le nombre">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="trois" data-ok="true" aria-label="3"><span aria-hidden="true">3</span></button>
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="cinq" aria-label="5"><span aria-hidden="true">5</span></button>
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="huit" aria-label="8"><span aria-hidden="true">8</span></button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Écoutez, touchez le nombre : 7 -->
+        <section class="pp-ecran" data-consigne="Écoutez. Touchez le nombre que vous entendez.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="sept" aria-label="Écouter le nombre">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="deux" aria-label="2"><span aria-hidden="true">2</span></button>
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="sept" data-ok="true" aria-label="7"><span aria-hidden="true">7</span></button>
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="neuf" aria-label="9"><span aria-hidden="true">9</span></button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Écoutez, touchez le nombre : 5 -->
+        <section class="pp-ecran" data-consigne="Écoutez. Touchez le nombre que vous entendez.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="cinq" aria-label="Écouter le nombre">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="un" aria-label="1"><span aria-hidden="true">1</span></button>
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="cinq" data-ok="true" aria-label="5"><span aria-hidden="true">5</span></button>
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="six" aria-label="6"><span aria-hidden="true">6</span></button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Écoutez, touchez le nombre : 9 -->
+        <section class="pp-ecran" data-consigne="Écoutez. Touchez le nombre que vous entendez.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="neuf" aria-label="Écouter le nombre">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="quatre" aria-label="4"><span aria-hidden="true">4</span></button>
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="neuf" data-ok="true" aria-label="9"><span aria-hidden="true">9</span></button>
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="dix" aria-label="10"><span aria-hidden="true">10</span></button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Écoutez, touchez le nombre : 0 -->
+        <section class="pp-ecran" data-consigne="Écoutez. Touchez le nombre que vous entendez.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="zéro" aria-label="Écouter le nombre">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="zéro" data-ok="true" aria-label="0"><span aria-hidden="true">0</span></button>
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="six" aria-label="6"><span aria-hidden="true">6</span></button>
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="huit" aria-label="8"><span aria-hidden="true">8</span></button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Combien ? 4 -->
+        <section class="pp-ecran" data-consigne="Comptez. Touchez le bon nombre.">
+            <div class="pp-rangee pp-compter" aria-label="4 images">
+                <span class="pp-image" aria-hidden="true">🍎</span>
+                <span class="pp-image" aria-hidden="true">🍎</span>
+                <span class="pp-image" aria-hidden="true">🍎</span>
+                <span class="pp-image" aria-hidden="true">🍎</span>
+            </div>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="trois" aria-label="3"><span aria-hidden="true">3</span></button>
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="quatre" data-ok="true" aria-label="4"><span aria-hidden="true">4</span></button>
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="six" aria-label="6"><span aria-hidden="true">6</span></button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Combien ? 6 -->
+        <section class="pp-ecran" data-consigne="Comptez. Touchez le bon nombre.">
+            <div class="pp-rangee pp-compter" aria-label="6 images">
+                <span class="pp-image" aria-hidden="true">⭐</span>
+                <span class="pp-image" aria-hidden="true">⭐</span>
+                <span class="pp-image" aria-hidden="true">⭐</span>
+                <span class="pp-image" aria-hidden="true">⭐</span>
+                <span class="pp-image" aria-hidden="true">⭐</span>
+                <span class="pp-image" aria-hidden="true">⭐</span>
+            </div>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="cinq" aria-label="5"><span aria-hidden="true">5</span></button>
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="six" data-ok="true" aria-label="6"><span aria-hidden="true">6</span></button>
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="neuf" aria-label="9"><span aria-hidden="true">9</span></button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Combien ? 2 -->
+        <section class="pp-ecran" data-consigne="Comptez. Touchez le bon nombre.">
+            <div class="pp-rangee pp-compter" aria-label="2 images">
+                <span class="pp-image" aria-hidden="true">🐱</span>
+                <span class="pp-image" aria-hidden="true">🐱</span>
+            </div>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="deux" data-ok="true" aria-label="2"><span aria-hidden="true">2</span></button>
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="trois" aria-label="3"><span aria-hidden="true">3</span></button>
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="sept" aria-label="7"><span aria-hidden="true">7</span></button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Tableau de nombres : toucher pour écouter -->
+        <section class="pp-ecran" data-consigne="Voici les dizaines. Touchez un nombre pour l'écouter. Puis touchez la flèche." data-pp-rester>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-chiffre" data-pp-dire="dix" aria-label="10">
+                    <span aria-hidden="true">10</span>
+                </button>
+                <button type="button" class="pp-btn pp-chiffre" data-pp-dire="vingt" aria-label="20">
+                    <span aria-hidden="true">20</span>
+                </button>
+                <button type="button" class="pp-btn pp-chiffre" data-pp-dire="trente" aria-label="30">
+                    <span aria-hidden="true">30</span>
+                </button>
+                <button type="button" class="pp-btn pp-chiffre" data-pp-dire="quarante" aria-label="40">
+                    <span aria-hidden="true">40</span>
+                </button>
+                <button type="button" class="pp-btn pp-chiffre" data-pp-dire="cinquante" aria-label="50">
+                    <span aria-hidden="true">50</span>
+                </button>
+            </div>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-suivant aria-label="Suivant">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <!-- Tableau de nombres : toucher pour écouter -->
+        <section class="pp-ecran" data-consigne="Touchez un nombre pour l'écouter. Puis touchez la flèche." data-pp-rester>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-chiffre" data-pp-dire="soixante" aria-label="60">
+                    <span aria-hidden="true">60</span>
+                </button>
+                <button type="button" class="pp-btn pp-chiffre" data-pp-dire="soixante-dix" aria-label="70">
+                    <span aria-hidden="true">70</span>
+                </button>
+                <button type="button" class="pp-btn pp-chiffre" data-pp-dire="quatre-vingts" aria-label="80">
+                    <span aria-hidden="true">80</span>
+                </button>
+                <button type="button" class="pp-btn pp-chiffre" data-pp-dire="quatre-vingt-dix" aria-label="90">
+                    <span aria-hidden="true">90</span>
+                </button>
+                <button type="button" class="pp-btn pp-chiffre" data-pp-dire="cent" aria-label="100">
+                    <span aria-hidden="true">100</span>
+                </button>
+            </div>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-suivant aria-label="Suivant">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <!-- Écoutez, touchez le nombre : 20 -->
+        <section class="pp-ecran" data-consigne="Écoutez. Touchez le nombre que vous entendez.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="vingt" aria-label="Écouter le nombre">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="vingt" data-ok="true" aria-label="20"><span aria-hidden="true">20</span></button>
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="trente" aria-label="30"><span aria-hidden="true">30</span></button>
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="cinquante" aria-label="50"><span aria-hidden="true">50</span></button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Écoutez, touchez le nombre : 50 -->
+        <section class="pp-ecran" data-consigne="Écoutez. Touchez le nombre que vous entendez.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="cinquante" aria-label="Écouter le nombre">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="quarante" aria-label="40"><span aria-hidden="true">40</span></button>
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="cinquante" data-ok="true" aria-label="50"><span aria-hidden="true">50</span></button>
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="soixante" aria-label="60"><span aria-hidden="true">60</span></button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Écoutez, touchez le nombre : 80 -->
+        <section class="pp-ecran" data-consigne="Écoutez. Touchez le nombre que vous entendez.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="quatre-vingts" aria-label="Écouter le nombre">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="soixante" aria-label="60"><span aria-hidden="true">60</span></button>
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="quatre-vingts" data-ok="true" aria-label="80"><span aria-hidden="true">80</span></button>
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="quatre-vingt-dix" aria-label="90"><span aria-hidden="true">90</span></button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Écoutez, touchez le nombre : 100 -->
+        <section class="pp-ecran" data-consigne="Écoutez. Touchez le nombre que vous entendez.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="cent" aria-label="Écouter le nombre">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="dix" aria-label="10"><span aria-hidden="true">10</span></button>
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="soixante-dix" aria-label="70"><span aria-hidden="true">70</span></button>
+                <button type="button" class="pp-btn pp-choix pp-chiffre" data-pp-dire="cent" data-ok="true" aria-label="100"><span aria-hidden="true">100</span></button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <section class="pp-ecran" data-consigne="Bravo ! Vous connaissez les nombres jusqu'à cent." data-pp-rester>
+            <div class="pp-image" aria-hidden="true">🎉</div>
+            <div class="pp-rangee">
+                <a class="pp-btn pp-btn-plein" th:href="@{/premiers-pas/panneaux}" aria-label="Continuer : les panneaux"><span aria-hidden="true">▶</span></a>
+            </div>
+        </section>
+    </div>
+
+    <!-- Barre du bas : réécouter la consigne, revenir, progression -->
+    <div class="pp-barre">
+        <button type="button" class="pp-btn" data-pp-reecouter aria-label="Réécouter">
+            <span aria-hidden="true">🔊</span>
+        </button>
+        <button type="button" class="pp-btn" data-pp-precedent aria-label="Revenir en arrière" hidden>
+            <span aria-hidden="true">⬅️</span>
+        </button>
+        <div class="pp-points" aria-hidden="true"></div>
+    </div>
+</main>
+
+<div th:replace="~{fragments/footer :: footer}"></div>
+<th:block th:replace="~{fragments/assets :: bootstrap-js}"></th:block>
+<link rel="stylesheet" th:href="@{/css/premiers-pas.css(v=2)}">
+<script th:src="@{/js/say.js(v=2)}"></script>
+<script th:src="@{/js/premiers-pas.js(v=1)}"></script>
+</body>
+</html>
