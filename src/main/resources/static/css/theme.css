@@ -577,15 +577,12 @@ textarea.form-control {
     font-size: 0.95rem;
 }
 
+/* Un lien par ligne : icône + nom, zone tactile d'environ 44 px */
 .footer-social a {
     display: inline-flex;
     align-items: center;
+    gap: 0.6rem;
     min-height: 44px;
-}
-
-.footer-social a:has(.bi) {
-    justify-content: center;
-    min-width: 44px;
 }
 
 .site-footer a:hover {

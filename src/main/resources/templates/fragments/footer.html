@@ -52,15 +52,19 @@
 
             <div class="col-md-3 mb-4">
                 <h6 class="fw-bold">Suivez-nous</h6>
-                <div class="d-flex flex-wrap align-items-center gap-3 footer-social">
-                    <a th:href="@{/secourscatholique}" class="text-light text-decoration-none" target="_blank" rel="noopener noreferrer">Site
-                        du secours catholique</a>
-                    <a th:if="${!#strings.isEmpty(socialFacebook)}" th:href="${socialFacebook}" class="text-light"
+                <!-- Les liens sont l'un sous l'autre, chacun avec son icône et son nom, pour ne pas les confondre -->
+                <div class="d-flex flex-column align-items-start gap-1 footer-social">
+                    <a th:href="@{/secourscatholique}" class="text-light text-decoration-none" target="_blank" rel="noopener noreferrer">
+                        <i class="bi bi-globe2 fs-5" aria-hidden="true"></i>
+                        <span>Site du Secours Catholique</span></a>
+                    <a th:if="${!#strings.isEmpty(socialFacebook)}" th:href="${socialFacebook}" class="text-light text-decoration-none"
                        target="_blank" rel="noopener noreferrer" aria-label="Facebook du Secours Catholique (nouvel onglet)">
-                        <i class="bi bi-facebook fs-4" aria-hidden="true"></i></a>
-                    <a th:if="${!#strings.isEmpty(socialLinkedin)}" th:href="${socialLinkedin}" class="text-light"
+                        <i class="bi bi-facebook fs-5" aria-hidden="true"></i>
+                        <span>Facebook du Secours Catholique</span></a>
+                    <a th:if="${!#strings.isEmpty(socialLinkedin)}" th:href="${socialLinkedin}" class="text-light text-decoration-none"
                        target="_blank" rel="noopener noreferrer" aria-label="LinkedIn du Secours Catholique (nouvel onglet)">
-                        <i class="bi bi-linkedin fs-4" aria-hidden="true"></i></a>
+                        <i class="bi bi-linkedin fs-5" aria-hidden="true"></i>
+                        <span>LinkedIn du Secours Catholique</span></a>
                 </div>
             </div>
         </div>
