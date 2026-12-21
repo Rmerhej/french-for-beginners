@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/head :: head(title='Premiers pas : premières phrases')}"></head>
+<body>
+<a href="#main-content" class="visually-hidden-focusable">Aller au contenu principal</a>
+<div th:replace="~{fragments/navbar :: navbar}"></div>
+
+<main id="main-content" class="container py-4 pp">
+
+    <h1 class="visually-hidden">Premières phrases</h1>
+
+    <div class="pp-ecrans">
+        <section class="pp-ecran" data-consigne="">
+            <button type="button" class="pp-btn pp-btn-plein pp-cercle" data-pp-suivant aria-label="Commencer">
+                <span aria-hidden="true">▶</span>
+            </button>
+        </section>
+
+        <!-- Des phrases à écouter -->
+        <section class="pp-ecran" data-consigne="Touchez une image pour écouter la phrase. Puis touchez la flèche." data-pp-rester>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-carte-mot" data-pp-dire="Bonjour !" data-pp-vitesse="0.6" aria-label="Bonjour !">
+                    <span class="pp-image" aria-hidden="true">☀️</span>
+                    <span class="pp-mot" aria-hidden="true">Bonjour !</span>
+                </button>
+                <button type="button" class="pp-btn pp-carte-mot" data-pp-dire="Comment vous appelez-vous ?" data-pp-vitesse="0.6" aria-label="Comment vous appelez-vous ?">
+                    <span class="pp-image" aria-hidden="true">🙋</span>
+                    <span class="pp-mot" aria-hidden="true">Comment vous appelez-vous ?</span>
+                </button>
+                <button type="button" class="pp-btn pp-carte-mot" data-pp-dire="Où habitez-vous ?" data-pp-vitesse="0.6" aria-label="Où habitez-vous ?">
+                    <span class="pp-image" aria-hidden="true">🏠</span>
+                    <span class="pp-mot" aria-hidden="true">Où habitez-vous ?</span>
+                </button>
+                <button type="button" class="pp-btn pp-carte-mot" data-pp-dire="Au revoir !" data-pp-vitesse="0.6" aria-label="Au revoir !">
+                    <span class="pp-image" aria-hidden="true">👋</span>
+                    <span class="pp-mot" aria-hidden="true">Au revoir !</span>
+                </button>
+            </div>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-suivant aria-label="Suivant">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <!-- Écoutez et choisissez : Où habitez-vous ? -->
+        <section class="pp-ecran" data-consigne="Écoutez la question. Touchez la bonne image.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="Où habitez-vous ?" data-pp-vitesse="0.6" aria-label="Écouter">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="Au revoir !" aria-label="Au revoir !"><span class="pp-image" aria-hidden="true">👋</span><span class="pp-mot" aria-hidden="true">Au revoir !</span></button>
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="Bonjour !" aria-label="Bonjour !"><span class="pp-image" aria-hidden="true">☀️</span><span class="pp-mot" aria-hidden="true">Bonjour !</span></button>
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="Où habitez-vous ?" data-ok="true" aria-label="Où habitez-vous ?"><span class="pp-image" aria-hidden="true">🏠</span><span class="pp-mot" aria-hidden="true">Où habitez-vous ?</span></button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Écoutez et choisissez : Comment vous appelez-vous ? -->
+        <section class="pp-ecran" data-consigne="Écoutez la question. Touchez la bonne image.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="Comment vous appelez-vous ?" data-pp-vitesse="0.6" aria-label="Écouter">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="Au revoir !" aria-label="Au revoir !"><span class="pp-image" aria-hidden="true">👋</span><span class="pp-mot" aria-hidden="true">Au revoir !</span></button>
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="Comment vous appelez-vous ?" data-ok="true" aria-label="Comment vous appelez-vous ?"><span class="pp-image" aria-hidden="true">🙋</span><span class="pp-mot" aria-hidden="true">Comment vous appelez-vous ?</span></button>
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="Où habitez-vous ?" aria-label="Où habitez-vous ?"><span class="pp-image" aria-hidden="true">🏠</span><span class="pp-mot" aria-hidden="true">Où habitez-vous ?</span></button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Mes informations : prénom et ville -->
+        <section class="pp-ecran" id="pp-e-infos" data-consigne="Écrivez le prénom et la ville. Puis touchez la flèche.">
+            <label for="pp-in-prenom" class="pp-saisie-aide">Prénom</label>
+            <input type="text" id="pp-in-prenom" class="pp-saisie" maxlength="20" autocomplete="off" autocapitalize="words" spellcheck="false">
+            <label for="pp-in-ville" class="pp-saisie-aide">Ville</label>
+            <input type="text" id="pp-in-ville" class="pp-saisie" maxlength="30" autocomplete="off" autocapitalize="words" spellcheck="false">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-valider-infos aria-label="Valider">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <!-- Je m'appelle … -->
+        <section class="pp-ecran" id="pp-e-nom" data-consigne="" data-pp-rester>
+            <div class="pp-image" aria-hidden="true">🙋</div>
+            <p class="pp-phrase" aria-live="polite"></p>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire-phrase="nom" aria-label="Écouter la phrase"><span aria-hidden="true">🔊</span></button>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-suivant aria-label="Suivant">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <!-- J'habite à … -->
+        <section class="pp-ecran" id="pp-e-ville" data-consigne="" data-pp-rester>
+            <div class="pp-image" aria-hidden="true">🏠</div>
+            <p class="pp-phrase" aria-live="polite"></p>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire-phrase="ville" aria-label="Écouter la phrase"><span aria-hidden="true">🔊</span></button>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-suivant aria-label="Suivant">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <!-- Remettre les mots dans l'ordre : je m'appelle -->
+        <section class="pp-ecran" id="pp-e-mots-nom" data-consigne="Remettez les mots dans l'ordre.">
+            <button type="button" class="pp-btn" data-pp-dire-phrase="nom" aria-label="Écouter la phrase"><span aria-hidden="true">🔊</span></button>
+            <div class="pp-mots-ligne" aria-label="Phrase à reconstituer"></div>
+            <div class="pp-rangee pp-tuiles"></div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Remettre les mots dans l'ordre : j'habite -->
+        <section class="pp-ecran" id="pp-e-mots-ville" data-consigne="Remettez les mots dans l'ordre.">
+            <button type="button" class="pp-btn" data-pp-dire-phrase="ville" aria-label="Écouter la phrase"><span aria-hidden="true">🔊</span></button>
+            <div class="pp-mots-ligne" aria-label="Phrase à reconstituer"></div>
+            <div class="pp-rangee pp-tuiles"></div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Question : comment vous appelez-vous ? -->
+        <section class="pp-ecran" id="pp-e-rep-nom" data-consigne="Écoutez la question. Touchez la bonne réponse.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="Comment vous appelez-vous ?" data-pp-vitesse="0.6" aria-label="Écouter la question"><span aria-hidden="true">🔊</span></button>
+            <div class="pp-rangee pp-reponses"></div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Question : où habitez-vous ? -->
+        <section class="pp-ecran" id="pp-e-rep-ville" data-consigne="Écoutez la question. Touchez la bonne réponse.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="Où habitez-vous ?" data-pp-vitesse="0.6" aria-label="Écouter la question"><span aria-hidden="true">🔊</span></button>
+            <div class="pp-rangee pp-reponses"></div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <section class="pp-ecran" data-consigne="Bravo ! Vous savez dire votre prénom et où vous habitez." data-pp-rester>
+            <div class="pp-image" aria-hidden="true">🎉</div>
+            <div class="pp-rangee">
+                <a class="pp-btn" th:href="@{/premiers-pas}" aria-label="Retour au début de Premiers pas"><span aria-hidden="true">🏠</span></a>
+                <a class="pp-btn pp-btn-plein" th:href="@{/niveauDebutant}" aria-label="Continuer : niveau débutant, pour ceux qui savent lire"><span aria-hidden="true">📘</span></a>
+            </div>
+        </section>
+    </div>
+
+    <!-- Barre du bas : réécouter la consigne, revenir, progression -->
+    <div class="pp-barre">
+        <button type="button" class="pp-btn" data-pp-reecouter aria-label="Réécouter">
+            <span aria-hidden="true">🔊</span>
+        </button>
+        <button type="button" class="pp-btn" data-pp-precedent aria-label="Revenir en arrière" hidden>
+            <span aria-hidden="true">⬅️</span>
+        </button>
+        <div class="pp-points" aria-hidden="true"></div>
+    </div>
+</main>
+
+<div th:replace="~{fragments/footer :: footer}"></div>
+<th:block th:replace="~{fragments/assets :: bootstrap-js}"></th:block>
+<link rel="stylesheet" th:href="@{/css/premiers-pas.css(v=3)}">
+<script th:src="@{/js/say.js(v=2)}"></script>
+<script th:src="@{/js/premiers-pas.js(v=1)}"></script>
+<script th:src="@{/js/premiers-pas-phrases.js(v=1)}"></script>
+</body>
+</html>

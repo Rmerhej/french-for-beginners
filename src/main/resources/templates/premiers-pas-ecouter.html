@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/head :: head(title='Premiers pas : écouter')}"></head>
+<body>
+<a href="#main-content" class="visually-hidden-focusable">Aller au contenu principal</a>
+<div th:replace="~{fragments/navbar :: navbar}"></div>
+
+<main id="main-content" class="container py-4 pp">
+
+    <h1 class="visually-hidden">Écouter</h1>
+
+    <div class="pp-ecrans">
+        <section class="pp-ecran" data-consigne="">
+            <button type="button" class="pp-btn pp-btn-plein pp-cercle" data-pp-suivant aria-label="Commencer">
+                <span aria-hidden="true">▶</span>
+            </button>
+        </section>
+
+        <!-- Toucher pour écouter -->
+        <section class="pp-ecran" data-consigne="Touchez une image pour écouter le mot. Puis touchez la flèche." data-pp-rester>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-carte-mot" data-pp-dire="Bonjour" data-pp-vitesse="0.6" aria-label="Bonjour">
+                    <span class="pp-image" aria-hidden="true">☀️</span>
+                    <span class="pp-mot" aria-hidden="true">Bonjour</span>
+                </button>
+                <button type="button" class="pp-btn pp-carte-mot" data-pp-dire="Bonsoir" data-pp-vitesse="0.6" aria-label="Bonsoir">
+                    <span class="pp-image" aria-hidden="true">🌙</span>
+                    <span class="pp-mot" aria-hidden="true">Bonsoir</span>
+                </button>
+                <button type="button" class="pp-btn pp-carte-mot" data-pp-dire="Au revoir" data-pp-vitesse="0.6" aria-label="Au revoir">
+                    <span class="pp-image" aria-hidden="true">👋</span>
+                    <span class="pp-mot" aria-hidden="true">Au revoir</span>
+                </button>
+            </div>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-suivant aria-label="Suivant">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <!-- Toucher pour écouter -->
+        <section class="pp-ecran" data-consigne="Touchez une image pour écouter le mot. Puis touchez la flèche." data-pp-rester>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-carte-mot" data-pp-dire="Merci" data-pp-vitesse="0.6" aria-label="Merci">
+                    <span class="pp-image" aria-hidden="true">🙏</span>
+                    <span class="pp-mot" aria-hidden="true">Merci</span>
+                </button>
+                <button type="button" class="pp-btn pp-carte-mot" data-pp-dire="S'il vous plaît" data-pp-vitesse="0.6" aria-label="S'il vous plaît">
+                    <span class="pp-image" aria-hidden="true">🤲</span>
+                    <span class="pp-mot" aria-hidden="true">S'il vous plaît</span>
+                </button>
+                <button type="button" class="pp-btn pp-carte-mot" data-pp-dire="Pardon" data-pp-vitesse="0.6" aria-label="Pardon">
+                    <span class="pp-image" aria-hidden="true">🙇</span>
+                    <span class="pp-mot" aria-hidden="true">Pardon</span>
+                </button>
+            </div>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-suivant aria-label="Suivant">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <!-- Écoutez et choisissez : Bonjour -->
+        <section class="pp-ecran" data-consigne="Écoutez. Touchez la bonne image.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="Bonjour" data-pp-vitesse="0.6" aria-label="Écouter">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="Bonjour" data-ok="true" aria-label="Bonjour"><span class="pp-image" aria-hidden="true">☀️</span><span class="pp-mot" aria-hidden="true">Bonjour</span></button>
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="Bonsoir" aria-label="Bonsoir"><span class="pp-image" aria-hidden="true">🌙</span><span class="pp-mot" aria-hidden="true">Bonsoir</span></button>
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="Merci" aria-label="Merci"><span class="pp-image" aria-hidden="true">🙏</span><span class="pp-mot" aria-hidden="true">Merci</span></button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Écoutez et choisissez : Merci -->
+        <section class="pp-ecran" data-consigne="Écoutez. Touchez la bonne image.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="Merci" data-pp-vitesse="0.6" aria-label="Écouter">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="Au revoir" aria-label="Au revoir"><span class="pp-image" aria-hidden="true">👋</span><span class="pp-mot" aria-hidden="true">Au revoir</span></button>
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="Merci" data-ok="true" aria-label="Merci"><span class="pp-image" aria-hidden="true">🙏</span><span class="pp-mot" aria-hidden="true">Merci</span></button>
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="Pardon" aria-label="Pardon"><span class="pp-image" aria-hidden="true">🙇</span><span class="pp-mot" aria-hidden="true">Pardon</span></button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Écoutez et choisissez : S'il vous plaît -->
+        <section class="pp-ecran" data-consigne="Écoutez. Touchez la bonne image.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="S'il vous plaît" data-pp-vitesse="0.6" aria-label="Écouter">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="Au revoir" aria-label="Au revoir"><span class="pp-image" aria-hidden="true">👋</span><span class="pp-mot" aria-hidden="true">Au revoir</span></button>
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="Bonsoir" aria-label="Bonsoir"><span class="pp-image" aria-hidden="true">🌙</span><span class="pp-mot" aria-hidden="true">Bonsoir</span></button>
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="S'il vous plaît" data-ok="true" aria-label="S'il vous plaît"><span class="pp-image" aria-hidden="true">🤲</span><span class="pp-mot" aria-hidden="true">S'il vous plaît</span></button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Toucher pour écouter -->
+        <section class="pp-ecran" data-consigne="Touchez une image pour écouter. Puis touchez la flèche." data-pp-rester>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-carte-mot" data-pp-dire="Oui" data-pp-vitesse="0.6" aria-label="Oui">
+                    <span class="pp-image" aria-hidden="true">👍</span>
+                    <span class="pp-mot" aria-hidden="true">Oui</span>
+                </button>
+                <button type="button" class="pp-btn pp-carte-mot" data-pp-dire="Non" data-pp-vitesse="0.6" aria-label="Non">
+                    <span class="pp-image" aria-hidden="true">👎</span>
+                    <span class="pp-mot" aria-hidden="true">Non</span>
+                </button>
+                <button type="button" class="pp-btn pp-carte-mot" data-pp-dire="Je ne comprends pas" data-pp-vitesse="0.6" aria-label="Je ne comprends pas">
+                    <span class="pp-image" aria-hidden="true">🤷</span>
+                    <span class="pp-mot" aria-hidden="true">Je ne comprends pas</span>
+                </button>
+            </div>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-suivant aria-label="Suivant">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <!-- Écoutez et choisissez : Oui -->
+        <section class="pp-ecran" data-consigne="Écoutez. Touchez la bonne image.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="Oui" data-pp-vitesse="0.6" aria-label="Écouter">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="Je ne comprends pas" aria-label="Je ne comprends pas"><span class="pp-image" aria-hidden="true">🤷</span><span class="pp-mot" aria-hidden="true">Je ne comprends pas</span></button>
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="Non" aria-label="Non"><span class="pp-image" aria-hidden="true">👎</span><span class="pp-mot" aria-hidden="true">Non</span></button>
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="Oui" data-ok="true" aria-label="Oui"><span class="pp-image" aria-hidden="true">👍</span><span class="pp-mot" aria-hidden="true">Oui</span></button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Écoutez et choisissez : Je ne comprends pas -->
+        <section class="pp-ecran" data-consigne="Écoutez. Touchez la bonne image.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="Je ne comprends pas" data-pp-vitesse="0.6" aria-label="Écouter">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="Je ne comprends pas" data-ok="true" aria-label="Je ne comprends pas"><span class="pp-image" aria-hidden="true">🤷</span><span class="pp-mot" aria-hidden="true">Je ne comprends pas</span></button>
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="Non" aria-label="Non"><span class="pp-image" aria-hidden="true">👎</span><span class="pp-mot" aria-hidden="true">Non</span></button>
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="Oui" aria-label="Oui"><span class="pp-image" aria-hidden="true">👍</span><span class="pp-mot" aria-hidden="true">Oui</span></button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Toucher pour écouter -->
+        <section class="pp-ecran" data-consigne="Touchez une image pour écouter le mot. Puis touchez la flèche." data-pp-rester>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-carte-mot" data-pp-dire="eau" data-pp-vitesse="0.6" aria-label="eau">
+                    <span class="pp-image" aria-hidden="true">💧</span>
+                    <span class="pp-mot" aria-hidden="true">eau</span>
+                </button>
+                <button type="button" class="pp-btn pp-carte-mot" data-pp-dire="pain" data-pp-vitesse="0.6" aria-label="pain">
+                    <span class="pp-image" aria-hidden="true">🍞</span>
+                    <span class="pp-mot" aria-hidden="true">pain</span>
+                </button>
+                <button type="button" class="pp-btn pp-carte-mot" data-pp-dire="lait" data-pp-vitesse="0.6" aria-label="lait">
+                    <span class="pp-image" aria-hidden="true">🥛</span>
+                    <span class="pp-mot" aria-hidden="true">lait</span>
+                </button>
+            </div>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-suivant aria-label="Suivant">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <!-- Toucher pour écouter -->
+        <section class="pp-ecran" data-consigne="Touchez une image pour écouter le mot. Puis touchez la flèche." data-pp-rester>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-carte-mot" data-pp-dire="téléphone" data-pp-vitesse="0.6" aria-label="téléphone">
+                    <span class="pp-image" aria-hidden="true">📞</span>
+                    <span class="pp-mot" aria-hidden="true">téléphone</span>
+                </button>
+                <button type="button" class="pp-btn pp-carte-mot" data-pp-dire="bus" data-pp-vitesse="0.6" aria-label="bus">
+                    <span class="pp-image" aria-hidden="true">🚌</span>
+                    <span class="pp-mot" aria-hidden="true">bus</span>
+                </button>
+                <button type="button" class="pp-btn pp-carte-mot" data-pp-dire="médecin" data-pp-vitesse="0.6" aria-label="médecin">
+                    <span class="pp-image" aria-hidden="true">🩺</span>
+                    <span class="pp-mot" aria-hidden="true">médecin</span>
+                </button>
+            </div>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-suivant aria-label="Suivant">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <!-- Toucher pour écouter -->
+        <section class="pp-ecran" data-consigne="Touchez une image pour écouter le mot. Puis touchez la flèche." data-pp-rester>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-carte-mot" data-pp-dire="argent" data-pp-vitesse="0.6" aria-label="argent">
+                    <span class="pp-image" aria-hidden="true">💶</span>
+                    <span class="pp-mot" aria-hidden="true">argent</span>
+                </button>
+                <button type="button" class="pp-btn pp-carte-mot" data-pp-dire="clé" data-pp-vitesse="0.6" aria-label="clé">
+                    <span class="pp-image" aria-hidden="true">🔑</span>
+                    <span class="pp-mot" aria-hidden="true">clé</span>
+                </button>
+                <button type="button" class="pp-btn pp-carte-mot" data-pp-dire="travail" data-pp-vitesse="0.6" aria-label="travail">
+                    <span class="pp-image" aria-hidden="true">💼</span>
+                    <span class="pp-mot" aria-hidden="true">travail</span>
+                </button>
+            </div>
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-suivant aria-label="Suivant">
+                <span aria-hidden="true">➡️</span>
+            </button>
+        </section>
+
+        <!-- Écoutez et choisissez : pain -->
+        <section class="pp-ecran" data-consigne="Écoutez. Touchez la bonne image.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="pain" data-pp-vitesse="0.6" aria-label="Écouter">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="eau" aria-label="eau"><span class="pp-image" aria-hidden="true">💧</span><span class="pp-mot" aria-hidden="true">eau</span></button>
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="lait" aria-label="lait"><span class="pp-image" aria-hidden="true">🥛</span><span class="pp-mot" aria-hidden="true">lait</span></button>
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="pain" data-ok="true" aria-label="pain"><span class="pp-image" aria-hidden="true">🍞</span><span class="pp-mot" aria-hidden="true">pain</span></button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Écoutez et choisissez : bus -->
+        <section class="pp-ecran" data-consigne="Écoutez. Touchez la bonne image.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="bus" data-pp-vitesse="0.6" aria-label="Écouter">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="bus" data-ok="true" aria-label="bus"><span class="pp-image" aria-hidden="true">🚌</span><span class="pp-mot" aria-hidden="true">bus</span></button>
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="médecin" aria-label="médecin"><span class="pp-image" aria-hidden="true">🩺</span><span class="pp-mot" aria-hidden="true">médecin</span></button>
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="téléphone" aria-label="téléphone"><span class="pp-image" aria-hidden="true">📞</span><span class="pp-mot" aria-hidden="true">téléphone</span></button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Écoutez et choisissez : clé -->
+        <section class="pp-ecran" data-consigne="Écoutez. Touchez la bonne image.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="clé" data-pp-vitesse="0.6" aria-label="Écouter">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="argent" aria-label="argent"><span class="pp-image" aria-hidden="true">💶</span><span class="pp-mot" aria-hidden="true">argent</span></button>
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="clé" data-ok="true" aria-label="clé"><span class="pp-image" aria-hidden="true">🔑</span><span class="pp-mot" aria-hidden="true">clé</span></button>
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="travail" aria-label="travail"><span class="pp-image" aria-hidden="true">💼</span><span class="pp-mot" aria-hidden="true">travail</span></button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <!-- Écoutez et choisissez : médecin -->
+        <section class="pp-ecran" data-consigne="Écoutez le mot. Touchez le mot que vous entendez.">
+            <button type="button" class="pp-btn pp-btn-plein" data-pp-dire="médecin" data-pp-vitesse="0.6" aria-label="Écouter">
+                <span aria-hidden="true">🔊</span>
+            </button>
+            <div class="pp-rangee">
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="bus" aria-label="bus"><span class="pp-mot" aria-hidden="true">bus</span></button>
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="médecin" data-ok="true" aria-label="médecin"><span class="pp-mot" aria-hidden="true">médecin</span></button>
+                <button type="button" class="pp-btn pp-choix pp-carte-mot" data-pp-dire="téléphone" aria-label="téléphone"><span class="pp-mot" aria-hidden="true">téléphone</span></button>
+            </div>
+            <div class="pp-coche" aria-hidden="true">✔</div>
+        </section>
+
+        <section class="pp-ecran" data-consigne="Bravo ! Vous avez bien écouté." data-pp-rester>
+            <div class="pp-image" aria-hidden="true">🎉</div>
+            <div class="pp-rangee">
+                <a class="pp-btn pp-btn-plein" th:href="@{/premiers-pas/lettres}" aria-label="Continuer : les lettres"><span aria-hidden="true">▶</span></a>
+            </div>
+        </section>
+    </div>
+
+    <!-- Barre du bas : réécouter la consigne, revenir, progression -->
+    <div class="pp-barre">
+        <button type="button" class="pp-btn" data-pp-reecouter aria-label="Réécouter">
+            <span aria-hidden="true">🔊</span>
+        </button>
+        <button type="button" class="pp-btn" data-pp-precedent aria-label="Revenir en arrière" hidden>
+            <span aria-hidden="true">⬅️</span>
+        </button>
+        <div class="pp-points" aria-hidden="true"></div>
+    </div>
+</main>
+
+<div th:replace="~{fragments/footer :: footer}"></div>
+<th:block th:replace="~{fragments/assets :: bootstrap-js}"></th:block>
+<link rel="stylesheet" th:href="@{/css/premiers-pas.css(v=3)}">
+<script th:src="@{/js/say.js(v=2)}"></script>
+<script th:src="@{/js/premiers-pas.js(v=1)}"></script>
+</body>
+</html>

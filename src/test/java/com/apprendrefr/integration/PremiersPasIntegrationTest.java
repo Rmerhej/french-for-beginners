@@ -31,7 +31,9 @@ class PremiersPasIntegrationTest {
                 .andExpect(content().string(containsString("/premiers-pas/lettres")))
                 .andExpect(content().string(containsString("/premiers-pas/mon-prenom")))
                 .andExpect(content().string(containsString("/premiers-pas/nombres")))
-                .andExpect(content().string(containsString("/premiers-pas/panneaux")));
+                .andExpect(content().string(containsString("/premiers-pas/panneaux")))
+                .andExpect(content().string(containsString("/premiers-pas/ecouter")))
+                .andExpect(content().string(containsString("/premiers-pas/phrases")));
     }
 
     @Test
@@ -53,6 +55,35 @@ class PremiersPasIntegrationTest {
                 .andExpect(content().string(containsString("data-lettre=\"o\"")))
                 .andExpect(content().string(containsString("data-lettre=\"u\"")))
                 .andExpect(content().string(containsString("/js/premiers-pas-trace.js")));
+    }
+
+    @Test
+    void listenModuleTeachesGreetingsAndDailyWords() throws Exception {
+        mockMvc.perform(get("/premiers-pas/ecouter"))
+                .andExpect(status().isOk())
+                .andExpect(content().string(containsString("data-pp-dire=\"Bonjour\"")))
+                .andExpect(content().string(containsString("data-pp-dire=\"Merci\"")))
+                .andExpect(content().string(containsString("data-pp-dire=\"Je ne comprends pas\"")))
+                .andExpect(content().string(containsString("data-pp-dire=\"pain\"")));
+    }
+
+    @Test
+    void sentencesModuleBuildsFromTheNameAndTheCity() throws Exception {
+        mockMvc.perform(get("/premiers-pas/phrases"))
+                .andExpect(status().isOk())
+                .andExpect(content().string(containsString("id=\"pp-in-prenom\"")))
+                .andExpect(content().string(containsString("id=\"pp-in-ville\"")))
+                .andExpect(content().string(containsString("/js/premiers-pas-phrases.js")))
+                .andExpect(content().string(containsString("/niveauDebutant")));
+    }
+
+    @Test
+    void levelTestStartsWithAPictureQuestionAboutReading() throws Exception {
+        mockMvc.perform(get("/testEval"))
+                .andExpect(status().isOk())
+                .andExpect(content().string(containsString("Savez-vous lire en français ?")))
+                .andExpect(content().string(containsString("href=\"/premiers-pas\"")))
+                .andExpect(content().string(containsString("href=\"#questions-test\"")));
     }
 
     @Test

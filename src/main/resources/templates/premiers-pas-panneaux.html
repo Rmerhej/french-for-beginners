@@ -440,7 +440,7 @@
             <div class="pp-image" aria-hidden="true">🎉</div>
             <div class="pp-rangee">
                 <a class="pp-btn" th:href="@{/premiers-pas}" aria-label="Retour au début de Premiers pas"><span aria-hidden="true">🏠</span></a>
-                <a class="pp-btn pp-btn-plein" th:href="@{/niveauDebutant}" aria-label="Continuer : niveau débutant, pour ceux qui savent lire"><span aria-hidden="true">📘</span></a>
+                <a class="pp-btn pp-btn-plein" th:href="@{/premiers-pas/phrases}" aria-label="Continuer : mes premières phrases"><span aria-hidden="true">▶</span></a>
             </div>
         </section>
     </div>
@@ -459,7 +459,7 @@
 
 <div th:replace="~{fragments/footer :: footer}"></div>
 <th:block th:replace="~{fragments/assets :: bootstrap-js}"></th:block>
-<link rel="stylesheet" th:href="@{/css/premiers-pas.css(v=2)}">
+<link rel="stylesheet" th:href="@{/css/premiers-pas.css(v=3)}">
 <script th:src="@{/js/say.js(v=2)}"></script>
 <script th:src="@{/js/premiers-pas.js(v=1)}"></script>
 </body>

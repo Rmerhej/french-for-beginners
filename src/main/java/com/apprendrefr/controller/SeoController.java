@@ -27,6 +27,7 @@ public class SeoController {
             "/prononciation", "/cultureFrancaise", "/themes", "/chiffresEtLettres", "/lesVerbes",
             "/premiers-pas", "/premiers-pas/utiliser", "/premiers-pas/lettres", "/premiers-pas/mon-prenom",
             "/premiers-pas/nombres", "/premiers-pas/panneaux",
+            "/premiers-pas/ecouter", "/premiers-pas/phrases",
             "/niveauDebutant", "/niveauConsolidation", "/niveauApprofondissement", "/lessons", "/conjugueur", "/conjugaison-par-niveau", "/testEval");
 
     private final String baseUrl;

@@ -16,6 +16,16 @@ public class PremiersPasController {
         return "premiers-pas";
     }
 
+    @GetMapping("/premiers-pas/ecouter")
+    public String ecouter() {
+        return "premiers-pas-ecouter";
+    }
+
+    @GetMapping("/premiers-pas/phrases")
+    public String phrases() {
+        return "premiers-pas-phrases";
+    }
+
     @GetMapping("/premiers-pas/utiliser")
     public String utiliser() {
         return "premiers-pas-utiliser";
