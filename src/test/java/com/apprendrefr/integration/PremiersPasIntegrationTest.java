@@ -104,7 +104,7 @@ class PremiersPasIntegrationTest {
                 .andExpect(content().string(containsString("Sortie")))
                 .andExpect(content().string(containsString("Pharmacie")))
                 .andExpect(content().string(containsString("Mairie")))
-                .andExpect(content().string(containsString("/niveauDebutant")));
+                .andExpect(content().string(containsString("/premiers-pas/phrases")));
     }
 
     @Test
